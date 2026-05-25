@@ -1,7 +1,7 @@
 # Documentation Mímir (réécrite)
 
-Version framework : **2.4.0**  
-Révision documentation : **2026-03-15**
+Version framework : **3.0.0**  
+Révision documentation : **2026-05-25**
 
 Cette documentation remplace l’ancienne doc (archivée dans [docs_archive/2026-02-14/](../docs_archive/2026-02-14/)).
 
@@ -13,13 +13,54 @@ Si tu as l’impression que “la doc n’explique rien”, commence par les 3 p
 
 ## Index par tâche (guide rapide)
 
-| Je veux… | Lis… | Lance… |
-| --- | --- | --- |
-| vérifier que l’environnement marche | [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start) | `./bin/mimir --lua scripts/templates/template_new_model.lua` |
-| comprendre create/build/alloc/init | [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle) | `./bin/mimir --lua scripts/templates/template_new_model.lua` |
-| apprendre à passer des arguments | [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting) | `./bin/mimir --lua scripts/training/ponyxl_ddpm_train.lua -- --help` |
-| éviter les OOM et stabiliser les runs | [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory) | `./bin/mimir --lua scripts/benchmarks/benchmark_official.lua -- --safe --iters 1` |
-| sauver/charger proprement | [docs/03-API-Reference/02-Serialization.md](API-Reference-02-Serialization) | `./bin/mimir --lua scripts/tests/test_serialization_smoke.lua` |
+- Vérifier que l’environnement marche
+  - Lis : [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/templates/template_new_model.lua
+```
+
+- Comprendre create/build/alloc/init
+  - Lis : [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/templates/template_new_model.lua
+```
+
+- Démarrer rapidement avec la Pipeline API (v3.0)
+  - Lis : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/templates/template_pipeline_only.lua
+./bin/mimir --lua scripts/templates/template_pipeline_args.lua -- --no-train
+```
+
+- Apprendre à passer des arguments
+  - Lis : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/training/ponyxl_ddpm_train.lua -- --help
+```
+
+- Éviter les OOM et stabiliser les runs
+  - Lis : [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/benchmarks/benchmark_official.lua -- --safe --iters 1
+```
+
+- Sauver/charger proprement
+  - Lis : [docs/03-API-Reference/02-Serialization.md](API-Reference-02-Serialization)
+  - Lance :
+
+```bash
+./bin/mimir --lua scripts/tests/test_serialization_smoke.lua
+```
 
 ## Cheat sheet (conventions + champs importants)
 
@@ -31,7 +72,7 @@ Si tu as l’impression que “la doc n’explique rien”, commence par les 3 p
 | `text_ids` | ids int | entrée texte dédiée (NLP) |
 | `x` | float | sortie principale (convention) |
 
-### Champs de config Transformer (v2.4)
+### Champs de config Transformer (v3.0)
 
 | Champ | Sens |
 | --- | --- |
@@ -68,6 +109,7 @@ Si tu as l’impression que “la doc n’explique rien”, commence par les 3 p
 - Scripting Lua (args, globals) : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
 - Tokenizer & Encoder : [docs/02-User-Guide/07-Tokenizer-Encoder.md](User-Guide-07-Tokenizer-Encoder)
 - Checkpoints / reprise : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
+- Analyse d’un artefact modèle sur disque (SafeTensors / RawFolder / DebugJson) : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
 - Mémoire (Allocator, MemoryGuard) : [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory)
 - Scripts d’exemples : [docs/02-User-Guide/10-Examples.md](User-Guide-10-Examples)
 - Tutoriel VAEText : [docs/02-User-Guide/11-VAEText.md](User-Guide-11-VAEText)
@@ -88,8 +130,22 @@ Si tu as l’impression que “la doc n’explique rien”, commence par les 3 p
 - Sérialisation (détaillé) : [docs/03-API-Reference/16-Serialization.md](API-Reference-16-Serialization)
 - `Mimir.NeuroPulse` : [docs/03-API-Reference/17-NeuroPulse.md](API-Reference-17-NeuroPulse)
 - `Mimir.Layers` (ops) : [docs/03-API-Reference/18-Layers-Module.md](API-Reference-18-Layers-Module)
+- `Mimir.IO` (I/O images) : [docs/03-API-Reference/21-IO.md](API-Reference-21-IO)
 - Globals & aliases : [docs/03-API-Reference/19-Globals.md](API-Reference-19-Globals)
 - Mapping Lua ↔ C++ (sommaire) : [docs/03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping)
+
+## 🆕 Nouveautés v3.0.0 (résumé)
+
+| Quoi | Où |
+| --- | --- |
+| Nouveau module `Mimir.IO` (lecture image RGB u8) | [03-API-Reference/21-IO.md](API-Reference-21-IO) |
+| `Mimir.Model.create_from_config(full_cfg)` | [03-API-Reference/10-Model.md](API-Reference-10-Model) |
+| `Mimir.Model.dtype()` / dtype setter | [03-API-Reference/10-Model.md](API-Reference-10-Model) |
+| Alias `Mimir.model` (lowercase) | [03-API-Reference/19-Globals.md](API-Reference-19-Globals) |
+| Helpers PonyXL-DDPM (train/val/viz/text2img/vae_scale) | [03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping) |
+| Nouveaux templates : `template_pipeline_only.lua` + `template_pipeline_args.lua` | [scripts/README.md](../scripts/README.md) |
+| pipeline_api.lua : dtype robuste (Mimir.model / Mimir.Model) | [scripts/README.md](../scripts/README.md) |
+| Détection hardware au démarrage (AVX2/FMA/F16C/BMI2 + CUDA/ROCm) | `bin/mimir --help` |
 
 ## 4) Internals (comment ça marche)
 
@@ -115,6 +171,7 @@ Si tu as l’impression que “la doc n’explique rien”, commence par les 3 p
 
 - Performance & tuning CPU : [docs/05-Advanced/01-Performance.md](Advanced-01-Performance)
 - Debug & stabilité numérique : [docs/05-Advanced/02-Debugging.md](Advanced-02-Debugging)
+- Analyse modèle (outil `analyze_model.lua`, graphe Mermaid Markdown) : [docs/05-Advanced/02-Debugging.md](Advanced-02-Debugging)
 - LLM (état / manque / roadmap) : [docs/05-Advanced/03-LLM-Readiness.md](Advanced-03-LLM-Readiness)
 - Carte du code source (C/C++, fichier par fichier) : [docs/05-Advanced/04-Source-Code-Map.md](Advanced-04-Source-Code-Map)
 
