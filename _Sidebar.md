@@ -58,12 +58,15 @@
 - [[RuntimeAllocator And Scratchpads|Architecture-Internals-18-RuntimeAllocator-And-Scratchpads]]
 - [[Models Registry And Builders|Architecture-Internals-19-Models-Registry-And-Builders]]
 - [[CLI EntryPoints|Architecture-Internals-20-CLI-EntryPoints]]
+- [[GPU Runtimes|Architecture-Internals-21-GPU-Runtimes]]
+- [[Planning|Architecture-Internals-22-Planning]]
 
 ### Advanced
 - [[Performance|Advanced-01-Performance]]
 - [[Debugging|Advanced-02-Debugging]]
 - [[LLM Readiness|Advanced-03-LLM-Readiness]]
 - [[Source Code Map|Advanced-04-Source-Code-Map]]
+- [[GPU Acceleration|Advanced-05-GPU-Acceleration]]
 
 ### Contributing
 - [[Contributing|Contributing-01-Contributing]]
