@@ -167,8 +167,8 @@ Parcours conseillé si tu reviens sur le projet après plusieurs semaines :
 | `Mimir.Model.dtype()` / dtype setter | [03-API-Reference/10-Model.md](API-Reference-10-Model) |
 | Alias `Mimir.model` (lowercase) | [03-API-Reference/19-Globals.md](API-Reference-19-Globals) |
 | Helpers PonyXL-DDPM (train/val/viz/text2img/vae_scale) | [03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping) |
-| Nouveaux templates : `template_pipeline_only.lua` + `template_pipeline_args.lua` | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/develop/scripts/README.md) |
-| pipeline_api.lua : dtype robuste (Mimir.model / Mimir.Model) | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/develop/scripts/README.md) |
+| Nouveaux templates : `template_pipeline_only.lua` + `template_pipeline_args.lua` | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/main/scripts/README.md) |
+| pipeline_api.lua : dtype robuste (Mimir.model / Mimir.Model) | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/main/scripts/README.md) |
 | Détection hardware au démarrage (AVX2/FMA/F16C/BMI2 + CUDA/ROCm) | `bin/mimir --help` |
 
 Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent encore de fonctionnalités “nouvelles en v3.0”. Lis cela comme “introduit dans la branche 3.0, toujours valable en 3.0.1”, et non comme une indication que la version courante serait restée sur la première release de cette branche.
@@ -214,7 +214,7 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 
 ## Où est la “vérité” ?
 
-- API Lua exportée : [src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/LuaScripting.cpp)
-- Moteur et exécution des layers : [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp)
-- Registre des architectures : [src/Models/Registry/ModelArchitectures.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp)
-- Tokenizer/ConditioningEncoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Encoder.cpp)
+- API Lua exportée : [src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/main/src/LuaScripting.cpp)
+- Moteur et exécution des layers : [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Model.cpp)
+- Registre des architectures : [src/Models/Registry/ModelArchitectures.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Models/Registry/ModelArchitectures.cpp)
+- Tokenizer/ConditioningEncoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Encoder.cpp)
