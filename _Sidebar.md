@@ -2,6 +2,7 @@
 **[[Home]]**
 
 ### General
+- [[Framework Philosophy|Framework-Philosophy]]
 - [[STYLE|STYLE]]
 
 ### Getting Started
@@ -40,6 +41,7 @@
 - [[Memory|API-Reference-14-Memory]]
 - [[Model|API-Reference-10-Model]]
 - [[NeuroPulse|API-Reference-17-NeuroPulse]]
+- [[Scripting Contract|API-Reference-00-Scripting-Contract]]
 - [[Serialization|API-Reference-02-Serialization]]
 - [[Serialization|API-Reference-16-Serialization]]
 - [[Tokenizer|API-Reference-12-Tokenizer]]

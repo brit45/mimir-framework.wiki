@@ -7,6 +7,8 @@ Cette documentation remplace l’ancienne doc (archivée dans [docs_archive/2026
 
 Guide de style documentation : [docs/00-STYLE.md](STYLE)
 
+Philosophie du projet : [docs/00-Framework-Philosophy.md](Framework-Philosophy)
+
 ---
 
 ## 🚀 NOUVEAU — Démarrage rapide (5-10 min)
@@ -24,6 +26,7 @@ Puis lis dans cet ordre :
 1. [Compilation & dépendances détaillées](Getting-Started-02-Installation) (si problèmes de build)
 2. [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle) (comprendre create/allocate/init/forward)
 3. [API Lua de base](API-Reference-19-Globals) (ce que le runtime injecte)
+4. [Contrat de scripting officiel](API-Reference-00-Scripting-Contract) (spec commune des bridges)
 
 ---
 
