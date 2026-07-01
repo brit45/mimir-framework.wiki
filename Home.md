@@ -205,6 +205,17 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 
 - Contribuer : [docs/06-Contributing/01-Contributing.md](Contributing-01-Contributing)
 - Ajouter une architecture + registre + script Lua + outils : [docs/06-Contributing/02-New-Architecture-And-Tools.md](Contributing-02-New-Architecture-And-Tools)
+- Chapitre développeur complet (models, runtimes, features, scripting multi-langage) : [docs/06-Contributing/03-Extending-Models-Runtimes-And-Features.md](Contributing-03-Extending-Models-Runtimes-And-Features)
+- Tutoriel pas-à-pas: ajouter une entrée Python (transposable Ruby/JS/Perl/Java/Rust) : [docs/06-Contributing/04-Tutorial-Add-Python-Scripting-Entry.md](Contributing-04-Tutorial-Add-Python-Scripting-Entry)
+
+## 7) Devs (guide d'implémentation)
+
+- Index développeur : [docs/07-Devs/00-INDEX.md](Devs-00-INDEX)
+- Fonctionnement du framework : [docs/07-Devs/01-How-The-Framework-Works.md](Devs-01-How-The-Framework-Works)
+- Construire un modèle (model.push + set_layer_io) : [docs/07-Devs/02-Building-Models-And-Layers.md](Devs-02-Building-Models-And-Layers)
+- Config + registre d'architectures : [docs/07-Devs/03-Config-And-Registry.md](Devs-03-Config-And-Registry)
+- Modifier / ajouter un runtime : [docs/07-Devs/04-Runtime-Development.md](Devs-04-Runtime-Development)
+- Contrat API scripting inter-langages : [docs/07-Devs/05-Scripting-System-Contract.md](Devs-05-Scripting-System-Contract)
 
 ## Convention de noms
 
@@ -214,7 +225,8 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 
 ## Où est la “vérité” ?
 
-- API Lua exportée : [src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/main/src/LuaScripting.cpp)
+- Contrat API scripting (globals/aliases partagés) : [src/scriptings/ScriptingContext.hpp](https://github.com/brit45/mimir-framework/blob/main/src/scriptings/ScriptingContext.hpp)
+- API Lua exportée (implémentation) : [src/scriptings/Lua/luaScripting/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/main/src/scriptings/Lua/luaScripting/LuaScripting.cpp)
 - Moteur et exécution des layers : [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Model.cpp)
 - Registre des architectures : [src/Models/Registry/ModelArchitectures.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Models/Registry/ModelArchitectures.cpp)
 - Tokenizer/ConditioningEncoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/main/src/Encoder.cpp)
