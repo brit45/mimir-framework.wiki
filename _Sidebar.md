@@ -1,6 +1,9 @@
 ## Navigation
 **[[Home]]**
 
+### General
+- [[STYLE|STYLE]]
+
 ### Getting Started
 - [[CLI|Getting-Started-03-CLI]]
 - [[GET STARTED|Getting-Started-00-GET-STARTED]]

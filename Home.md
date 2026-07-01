@@ -5,6 +5,8 @@ Révision documentation : **2026-07-01**
 
 Cette documentation remplace l’ancienne doc (archivée dans [docs_archive/2026-02-14/](../docs_archive/2026-02-14/)).
 
+Guide de style documentation : [docs/00-STYLE.md](STYLE)
+
 ---
 
 ## 🚀 NOUVEAU — Démarrage rapide (5-10 min)
@@ -212,7 +214,7 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 
 - Index développeur : [docs/07-Devs/00-INDEX.md](Devs-00-INDEX)
 - Fonctionnement du framework : [docs/07-Devs/01-How-The-Framework-Works.md](Devs-01-How-The-Framework-Works)
-- Construire un modèle (model.push + set_layer_io) : [docs/07-Devs/02-Building-Models-And-Layers.md](Devs-02-Building-Models-And-Layers)
+- Construire un modèle (model.push + wiring C/C++) : [docs/07-Devs/02-Building-Models-And-Layers.md](Devs-02-Building-Models-And-Layers)
 - Config + registre d'architectures : [docs/07-Devs/03-Config-And-Registry.md](Devs-03-Config-And-Registry)
 - Modifier / ajouter un runtime : [docs/07-Devs/04-Runtime-Development.md](Devs-04-Runtime-Development)
 - Contrat API scripting inter-langages : [docs/07-Devs/05-Scripting-System-Contract.md](Devs-05-Scripting-System-Contract)
