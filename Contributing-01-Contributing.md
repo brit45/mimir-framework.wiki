@@ -1,5 +1,9 @@
 # Contribuer
 
+Compléments développeurs :
+
+- Ajouter une architecture + registry + script Lua + outils : [docs/06-Contributing/02-New-Architecture-And-Tools.md](Contributing-02-New-Architecture-And-Tools)
+
 ## Philosophie
 
 - Changements petits, testables.

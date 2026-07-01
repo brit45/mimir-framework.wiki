@@ -1,15 +1,31 @@
 # Documentation Mímir (réécrite)
 
-Version framework : **3.0.1**  
-Révision documentation : **2026-06-05**
+Version framework : **3.1.0**  
+Révision documentation : **2026-07-01**
 
 Cette documentation remplace l’ancienne doc (archivée dans [docs_archive/2026-02-14/](../docs_archive/2026-02-14/)).
 
-Si tu as l’impression que “la doc n’explique rien”, commence par les 3 pages ci-dessous :
+---
 
-- [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start) (faire tourner un script + forward)
-- [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle) (ordre des appels et pourquoi)
-- [docs/03-API-Reference/19-Globals.md](API-Reference-19-Globals) (ce que le runtime injecte, alias, pièges)
+## 🚀 NOUVEAU — Démarrage rapide (5-10 min)
+
+**👉 Si tu débutes, commence ICI :**
+
+→ **[🚀 GET STARTED](Getting-Started-00-GET-STARTED)** — Démarrage rapide en 5 étapes
+- Vérifier les prérequis
+- Compiler le framework
+- Exécuter un test rapide
+- Créer ton premier modèle
+- Sauvegarder un checkpoint
+
+Puis lis dans cet ordre :
+1. [Compilation & dépendances détaillées](Getting-Started-02-Installation) (si problèmes de build)
+2. [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle) (comprendre create/allocate/init/forward)
+3. [API Lua de base](API-Reference-19-Globals) (ce que le runtime injecte)
+
+---
+
+## 📚 Documentation complète par section
 
 ## Index par tâche (guide rapide)
 
@@ -113,11 +129,13 @@ Parcours conseillé si tu reviens sur le projet après plusieurs semaines :
 - Entraînement : [docs/02-User-Guide/04-Training.md](User-Guide-04-Training)
 - Inférence : [docs/02-User-Guide/05-Inference.md](User-Guide-05-Inference)
 - Scripting Lua (args, globals) : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
-- Tokenizer & Encoder : [docs/02-User-Guide/07-Tokenizer-Encoder.md](User-Guide-07-Tokenizer-Encoder)
+- Tokenizer & ConditioningEncoder : [docs/02-User-Guide/07-Tokenizer-Encoder.md](User-Guide-07-Tokenizer-Encoder)
 - Checkpoints / reprise : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
 - Analyse d’un artefact modèle sur disque (SafeTensors / RawFolder / DebugJson) : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
 - Mémoire (Allocator, MemoryGuard) : [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory)
 - Scripts d’exemples : [docs/02-User-Guide/10-Examples.md](User-Guide-10-Examples)
+- **Config-driven scripting** (`--conf` mode, workflows, automation) : [docs/02-User-Guide/08-Config-Driven-Scripting.md](User-Guide-08-Config-Driven-Scripting)
+- Scripts d'exemples : [docs/02-User-Guide/10-Examples.md](User-Guide-10-Examples)
 - Tutoriel VAEText : [docs/02-User-Guide/11-VAEText.md](User-Guide-11-VAEText)
 - Tutoriel Transformer/GPT : [docs/02-User-Guide/12-Transformer-GPT.md](User-Guide-12-Transformer-GPT)
 - Tutoriel diffusion (PonyXL/SD3.5) : [docs/02-User-Guide/13-Diffusion.md](User-Guide-13-Diffusion)
@@ -169,7 +187,7 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 - Autograd / gradients / backward : [docs/04-Architecture-Internals/13-Autograd-Gradients.md](Architecture-Internals-13-Autograd-Gradients)
 - Layers / `LayerOps` / layouts : [docs/04-Architecture-Internals/14-Layers-And-Ops.md](Architecture-Internals-14-Layers-And-Ops)
 - Sérialisation (implémentation) : [docs/04-Architecture-Internals/15-Serialization-Internals.md](Architecture-Internals-15-Serialization-Internals)
-- Tokenizer / Encoder (implémentation) : [docs/04-Architecture-Internals/16-Tokenizer-Encoder-Internals.md](Architecture-Internals-16-Tokenizer-Encoder-Internals)
+- Tokenizer / ConditioningEncoder (implémentation) : [docs/04-Architecture-Internals/16-Tokenizer-Encoder-Internals.md](Architecture-Internals-16-Tokenizer-Encoder-Internals)
 - Bindings Lua (implémentation) : [docs/04-Architecture-Internals/17-Lua-Bindings-Internals.md](Architecture-Internals-17-Lua-Bindings-Internals)
 - RuntimeAllocator / scratchpads : [docs/04-Architecture-Internals/18-RuntimeAllocator-And-Scratchpads.md](Architecture-Internals-18-RuntimeAllocator-And-Scratchpads)
 - Registre modèles / builders : [docs/04-Architecture-Internals/19-Models-Registry-And-Builders.md](Architecture-Internals-19-Models-Registry-And-Builders)
@@ -186,6 +204,7 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 ## 6) Contribution
 
 - Contribuer : [docs/06-Contributing/01-Contributing.md](Contributing-01-Contributing)
+- Ajouter une architecture + registre + script Lua + outils : [docs/06-Contributing/02-New-Architecture-And-Tools.md](Contributing-02-New-Architecture-And-Tools)
 
 ## Convention de noms
 
@@ -198,4 +217,4 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 - API Lua exportée : [src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/LuaScripting.cpp)
 - Moteur et exécution des layers : [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp)
 - Registre des architectures : [src/Models/Registry/ModelArchitectures.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp)
-- Tokenizer/Encoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Encoder.cpp)
+- Tokenizer/ConditioningEncoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Encoder.cpp)

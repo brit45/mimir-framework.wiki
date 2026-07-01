@@ -2,6 +2,7 @@
 **[[Home]]**
 
 ### Getting Started
+- [[GET STARTED|Getting-Started-00-GET-STARTED]]
 - [[Quick Start|Getting-Started-01-Quick-Start]]
 - [[Installation|Getting-Started-02-Installation]]
 - [[CLI|Getting-Started-03-CLI]]
@@ -17,6 +18,7 @@
 - [[Lua Scripting|User-Guide-06-Lua-Scripting]]
 - [[Tokenizer Encoder|User-Guide-07-Tokenizer-Encoder]]
 - [[Checkpoints|User-Guide-08-Checkpoints]]
+- [[Config Driven Scripting|User-Guide-08-Config-Driven-Scripting]]
 - [[Memory|User-Guide-09-Memory]]
 - [[Examples|User-Guide-10-Examples]]
 - [[VAEText|User-Guide-11-VAEText]]
@@ -70,3 +72,4 @@
 
 ### Contributing
 - [[Contributing|Contributing-01-Contributing]]
+- [[New Architecture And Tools|Contributing-02-New-Architecture-And-Tools]]
