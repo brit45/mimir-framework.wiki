@@ -16,6 +16,7 @@ Philosophie du projet : [docs/00-Framework-Philosophy.md](Framework-Philosophy)
 **👉 Si tu débutes, commence ICI :**
 
 → **[🚀 GET STARTED](Getting-Started-00-GET-STARTED)** — Démarrage rapide en 5 étapes
+
 - Vérifier les prérequis
 - Compiler le framework
 - Exécuter un test rapide
@@ -23,6 +24,7 @@ Philosophie du projet : [docs/00-Framework-Philosophy.md](Framework-Philosophy)
 - Sauvegarder un checkpoint
 
 Puis lis dans cet ordre :
+
 1. [Compilation & dépendances détaillées](Getting-Started-02-Installation) (si problèmes de build)
 2. [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle) (comprendre create/allocate/init/forward)
 3. [API Lua de base](API-Reference-19-Globals) (ce que le runtime injecte)
@@ -160,6 +162,7 @@ Parcours conseillé si tu reviens sur le projet après plusieurs semaines :
 - `Mimir.NeuroPulse` : [docs/03-API-Reference/17-NeuroPulse.md](API-Reference-17-NeuroPulse)
 - `Mimir.Layers` (ops) : [docs/03-API-Reference/18-Layers-Module.md](API-Reference-18-Layers-Module)
 - `Mimir.IO` (I/O images) : [docs/03-API-Reference/21-IO.md](API-Reference-21-IO)
+- Variables d'environnement (`MIMIR_*`) : [docs/03-API-Reference/22-Environment-Variables.md](API-Reference-22-Environment-Variables)
 - Globals & aliases : [docs/03-API-Reference/19-Globals.md](API-Reference-19-Globals)
 - Mapping Lua ↔ C++ (sommaire) : [docs/03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping)
 
@@ -176,7 +179,7 @@ Parcours conseillé si tu reviens sur le projet après plusieurs semaines :
 | pipeline_api.lua : dtype robuste (Mimir.model / Mimir.Model) | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/develop/scripts/README.md) |
 | Détection hardware au démarrage (AVX2/FMA/F16C/BMI2 + CUDA/ROCm) | `bin/mimir --help` |
 
-Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent encore de fonctionnalités “nouvelles en v3.0”. Lis cela comme “introduit dans la branche 3.0, toujours valable en 3.0.1”, et non comme une indication que la version courante serait restée sur la première release de cette branche.
+Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent encore de fonctionnalités “nouvelles en v3.0”. Lis cela comme “introduit dans la branche 3.x, toujours valable sur la version courante”, et non comme une indication que la version courante serait restée sur la première release de cette branche.
 
 ## 4) Internals (comment ça marche)
 
@@ -221,6 +224,11 @@ Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent
 - Config + registre d'architectures : [docs/07-Devs/03-Config-And-Registry.md](Devs-03-Config-And-Registry)
 - Modifier / ajouter un runtime : [docs/07-Devs/04-Runtime-Development.md](Devs-04-Runtime-Development)
 - Contrat API scripting inter-langages : [docs/07-Devs/05-Scripting-System-Contract.md](Devs-05-Scripting-System-Contract)
+
+## 8) Tuto
+
+- Index tuto : [docs/08-Tuto/00-INDEX.md](Tuto-00-INDEX)
+- Cours framework en 3 etapes (debutant -> etudiant -> avance) : [docs/08-Tuto/01-Cours-Framework-3-Etapes.md](Tuto-01-Cours-Framework-3-Etapes)
 
 ## Convention de noms
 
