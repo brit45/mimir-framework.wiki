@@ -89,6 +89,8 @@
 - [[INDEX|Devs-00-INDEX]]
 - [[Runtime Development|Devs-04-Runtime-Development]]
 - [[Scripting System Contract|Devs-05-Scripting-System-Contract]]
+- [[Visualizer Debug Runbook|Devs-07-Visualizer-Debug-Runbook]]
+- [[Visualizer Tips And Features|Devs-06-Visualizer-Tips-And-Features]]
 
 ### Tuto
 - [[Cours Framework 3 Etapes|Tuto-01-Cours-Framework-3-Etapes]]
