@@ -1,24 +1,16 @@
 # Inférence
 
-## Pour qui
-
-Débutant à intermédiaire.
-
-## Objectif
-
 Exécuter une inférence propre depuis un modèle créé ou chargé.
 
-## Avant de commencer
+**Public concerné :** Débutant à intermédiaire.
 
-Avoir un checkpoint ou une config d'architecture.
-
-## Résultat attendu
-
-Tu obtiens une sortie de modèle reproductible.
+> **Prérequis**
+>
+> Avoir un checkpoint ou une config d'architecture.
 
 ## Diagramme d'explication
 
-![Pipeline d'inférence](../graphs/12_inference_pipeline.svg)
+![Pipeline d'inférence](graphs/12_inference_pipeline.svg)
 
 Cette page se concentre sur l’inférence **via l’API Lua**.
 
@@ -45,7 +37,7 @@ Dans la plupart des scripts, on configure d’abord:
 - `Mimir.Allocator.configure({ max_ram_gb=..., enable_compression=true, swap_strategy="lru" })`
 - `Mimir.Model.set_hardware(true)` (si dispo)
 
-Exemples: `scripts/examples/example_conf_inference.lua`, `scripts/inferences/ponyxl_ddpm_text2img.lua`.
+Exemples: `scripts/examples/example_conf_inference.lua`, `scripts/inferences/hf_vae_decoder_infer.lua`.
 
 ### Exemple: charger un checkpoint puis faire un forward
 
@@ -97,7 +89,7 @@ L’API accepte deux formes d’inputs:
 
 Recommandation:
 
-- utilise la forme map même pour un seul input: ça évite de casser tes scripts si tu changes de modèle.
+- utilise la forme map même pour un seul input: ça évite de casser vos scripts si vous changez de modèle.
 
 ## Génération (LLM)
 
@@ -118,3 +110,9 @@ Dans l’état actuel, les scripts de démo montrent surtout:
 - utile pour certaines démos
 - pas recommandé comme base “production”
 - n’implique pas automatiquement une boucle d’échantillonnage moderne (sampling + cache)
+
+## Étapes suivantes
+
+- [Page précédente : Entraînement](User-Guide-04-Training)
+- [Index de la documentation](Home)
+- [Page suivante : Scripting Lua](User-Guide-06-Lua-Scripting)

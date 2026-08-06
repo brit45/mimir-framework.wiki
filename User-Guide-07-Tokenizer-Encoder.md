@@ -1,23 +1,14 @@
-# Tokenizer & ConditioningEncoder
-
-## Pour qui
-
-Débutant NLP à intermédiaire.
-
-## Objectif
+# Tokenizer et encodeur de conditionnement
 
 Comprendre le rôle du tokenizer et de l'encoder dans les workflows texte.
 
-## Avant de commencer
+**Public concerné :** Débutant NLP à intermédiaire.
 
-Savoir ce qu'est un vocabulaire de tokens.
+> **Prérequis**
+>
+> Savoir ce qu'est un vocabulaire de tokens.
 
-## Résultat attendu
-
-Tu sais quand figer ou composer le tokenizer.
-
-
-## Objectif
+## Rôle des composants
 
 - `Tokenizer` : texte ↔ ids.
 - `ConditioningEncoder` : embeddings (vecteurs) associés au tokenizer/vocab.
@@ -46,3 +37,9 @@ Voir la référence API :
 - `Mimir.Tokenizer.tokenize`, `tokenize_ensure`
 - `pad_sequence`, `vocab_size`, `save/load`
 - BPE: `learn_bpe`, `tokenize_bpe`
+
+## Étapes suivantes
+
+- [Page précédente : Scripting Lua](User-Guide-06-Lua-Scripting)
+- [Index de la documentation](Home)
+- [Page suivante : Checkpoints / reprise d’entraînement](User-Guide-08-Checkpoints)

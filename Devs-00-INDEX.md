@@ -1,52 +1,58 @@
-# Devs - Index
+# Développement du framework
 
-## Pour qui
+Cette section s'adresse aux personnes qui modifient le moteur C++, les modèles,
+les runtimes ou les bridges de scripting. Elle décrit les contrats à préserver
+et relie chaque mécanisme à ses sources de vérité.
 
-Développeur framework (C/C++/runtime/scripting).
+> **Limitation**
+> Lua est le bridge de référence pour le scripting métier. Les bridges
+> JavaScript, C# et Rust restent partiels tant que leur parité avec Lua n'est
+> pas explicitement validée.
 
-## Objectif
+## Parcours recommandé
 
-Implémenter ou modifier des briques techniques sans casser le contrat global.
+1. [Comprendre le fonctionnement du framework](Devs-01-How-The-Framework-Works)
+2. [Construire des modèles et des layers](Devs-02-Building-Models-And-Layers)
+3. [Comprendre la configuration et le registre](Devs-03-Config-And-Registry)
+4. [Développer un runtime](Devs-04-Runtime-Development)
+5. [Préserver le contrat de scripting](Devs-05-Scripting-System-Contract)
 
-## Avant de commencer
+Exécutez les tests associés à un composant avant et après toute modification.
+Un backend qui accepte un type de layer doit soit l'exécuter correctement, soit
+le refuser afin que le routeur puisse essayer le backend suivant.
 
-Comprendre le registre d'architectures et les conventions I/O.
+## Modèles et configuration
 
-## Résultat attendu
+- [Construction de modèles et de layers](Devs-02-Building-Models-And-Layers)
+- [Configuration et registre](Devs-03-Config-And-Registry)
+- [Ajouter une architecture et ses outils](Contributing-02-New-Architecture-And-Tools)
 
-Tu peux livrer des évolutions compatibles avec la base existante.
+## Runtimes
 
-Note de statut: Lua est le bridge de reference pour le scripting metier. Les bridges JS, C# et Rust existent, mais restent partiels tant que la parite n'est pas complete.
+- [Développement d'un runtime](Devs-04-Runtime-Development)
+- [Internals des runtimes GPU](Architecture-Internals-21-GPU-Runtimes)
+- [Tutoriel : modifier ou ajouter un runtime](Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime)
+- [Tutoriel : ajouter une opération](Tuto-05-Tuto-Ajouter-Op)
 
-Cette section est le point d'entree principal pour les developpeurs du framework.
+## Scripting et visualisation
 
-Objectif : expliquer comment le framework fonctionne de l'interieur et comment ajouter/modifier des briques sans casser la coherence globale.
+- [Contrat du système de scripting](Devs-05-Scripting-System-Contract)
+- [Étendre le visualizer](Devs-06-Visualizer-Tips-And-Features)
+- [Runbook de débogage du visualizer](Devs-07-Visualizer-Debug-Runbook)
 
-Chaque chapitre contient des demos orientees contraintes metier : reproductibilite, stabilite de contrat, fallback runtime, et tracabilite config.
+## Sources de vérité
 
-## Parcours recommande
+| Domaine | Sources principales |
+| --- | --- |
+| Modèle | `src/Model.hpp`, `src/Model.cpp` |
+| Registre | `src/Models/Registry/ModelArchitectures.hpp`, `ModelArchitectures.cpp` |
+| Runtime | `src/runtimes/AbstractRuntime.hpp`, `RuntimeRouter.cpp` |
+| Contrat de scripting | `src/scriptings/ScriptingContext.hpp`, `ScriptingRuntime.hpp` |
+| Bridge Lua | `src/scriptings/Lua/luaScripting/` |
 
-1. Lire le fonctionnement general du framework.
-2. Lire la construction des modeles (`model.push(...)`, I/O des layers).
-3. Lire la composition de config et l'enregistrement au registre.
-4. Lire la section runtime (modification et ajout).
-5. Lire le contrat API scripting (stabilite inter-langages).
-6. Executer les demos de chaque chapitre avant merge.
+## Étapes suivantes
 
-## Chapitres
-
-- Fonctionnement du framework : [docs/07-Devs/01-How-The-Framework-Works.md](Devs-01-How-The-Framework-Works)
-- Construire un modele (model.push + wiring C/C++) : [docs/07-Devs/02-Building-Models-And-Layers.md](Devs-02-Building-Models-And-Layers)
-- Config et registre : [docs/07-Devs/03-Config-And-Registry.md](Devs-03-Config-And-Registry)
-- Runtime (modifier / ajouter) : [docs/07-Devs/04-Runtime-Development.md](Devs-04-Runtime-Development)
-- Contrat API scripting : [docs/07-Devs/05-Scripting-System-Contract.md](Devs-05-Scripting-System-Contract)
-- Visualizer et tips (brancher/etendre) : [docs/07-Devs/06-Visualizer-Tips-And-Features.md](Devs-06-Visualizer-Tips-And-Features)
-- Runbook debug Viz (symptomes/corrections) : [docs/07-Devs/07-Visualizer-Debug-Runbook.md](Devs-07-Visualizer-Debug-Runbook)
-
-## Sources code de reference
-
-- Moteur modele : `src/Model.hpp`, `src/Model.cpp`
-- Registre archis : `src/Models/Registry/ModelArchitectures.hpp`, `src/Models/Registry/ModelArchitectures.cpp`
-- Runtime abstrait : `src/runtimes/AbstractRuntime.hpp`
-- Scripting (contrat commun) : `src/scriptings/ScriptingContext.hpp`, `src/scriptings/ScriptingRuntime.hpp`
-- Bridge Lua actuel : `src/scriptings/Lua/luaScripting/LuaScripting.hpp`, `src/scriptings/Lua/luaScripting/LuaScripting.cpp`
+Consultez l'[index des internals](Architecture-Internals-00-Internals-Index)
+pour étudier l'implémentation composant par composant, ou le
+[guide de contribution](Contributing-01-Contributing) avant de
+préparer une modification.

@@ -1,28 +1,20 @@
-# Checkpoints / reprise d’entraînement
-
-## Pour qui
-
-Débutant à intermédiaire.
-
-## Objectif
+# Checkpoints et reprise d’entraînement
 
 Sauvegarder, charger et reprendre sans perdre d'état utile.
 
-## Avant de commencer
+**Public concerné :** Débutant à intermédiaire.
 
-Avoir un modèle en mémoire (créé ou entraîné).
-
-## Résultat attendu
-
-Tu peux reprendre un run de manière fiable.
+> **Prérequis**
+>
+> Avoir un modèle en mémoire (créé ou entraîné).
 
 ## Diagrammes d'explication
 
-![Sérialisation des checkpoints](../graphs/09_serialization_checkpoint.svg)
+![Sérialisation des checkpoints](graphs/09_serialization_checkpoint.svg)
 
-![Inspection et export](../graphs/10_inspection_export.svg)
+![Inspection et export](graphs/10_inspection_export.svg)
 
-![Flux d'analyse de checkpoint](../graphs/25_checkpoint_analysis_flow.svg)
+![Flux d'analyse de checkpoint](graphs/25_checkpoint_analysis_flow.svg)
 
 
 ## Deux APIs existent
@@ -74,3 +66,9 @@ Bon pattern :
 - reprendre via `scripts/modules/checkpoint_resume.lua`
 
 VAEText : voir `scripts/training/train_vae_texte.lua`.
+
+## Étapes suivantes
+
+- [Page précédente : Tokenizer & ConditioningEncoder](User-Guide-07-Tokenizer-Encoder)
+- [Index de la documentation](Home)
+- [Page suivante : Mode `--conf`: Config-Driven Scripting](User-Guide-08-Config-Driven-Scripting)

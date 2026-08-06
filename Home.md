@@ -1,268 +1,177 @@
-# Documentation Mímir (réécrite)
+# Documentation Mímir 3.x
 
-Version framework : **3.1.0**  
-Révision documentation : **2026-07-01**
+Mímir est un framework C++ de construction, d'entraînement et d'exécution de
+modèles, pilotable depuis Lua. Sa documentation est progressive : elle permet
+de lancer un premier modèle rapidement, puis d'approfondir le moteur, les
+runtimes et les extensions sans changer de conventions en cours de route.
 
-Cette documentation remplace l’ancienne doc (archivée dans [docs_archive/2026-02-14/](../docs_archive/2026-02-14/)).
+> **Note**
+> Cette documentation décrit la branche 3.x actuelle. L'ancienne documentation
+> est conservée dans `docs_archive/` à titre historique, mais ne doit pas être
+> utilisée comme référence d'API.
 
-Guide de style documentation : [docs/00-STYLE.md](STYLE)
+## Sur cette page
 
-Philosophie du projet : [docs/00-Framework-Philosophy.md](Framework-Philosophy)
+- [Commencer ici](#commencer-ici)
+- [Prologue](#prologue)
+- [Bien démarrer](#bien-démarrer)
+- [Concepts d'architecture](#concepts-darchitecture)
+- [Les bases](#les-bases)
+- [Modèles](#modèles)
+- [Référence de l'API Lua](#référence-de-lapi-lua)
+- [Runtimes et matériel](#runtimes-et-matériel)
+- [Aller plus loin](#aller-plus-loin)
+- [Développement et extension](#développement-et-extension)
+- [Tutoriels](#tutoriels)
+- [Conventions essentielles](#conventions-essentielles)
+- [Étapes suivantes](#étapes-suivantes)
 
----
+## Commencer ici
 
-## Schémas SVG recommandés
+Si vous découvrez Mímir, suivez ces pages dans l'ordre :
 
-Pour accélérer la compréhension, voici les schémas les plus utiles:
+1. [Installation](Getting-Started-02-Installation)
+2. [Démarrage rapide](Getting-Started-00-GET-STARTED)
+3. [Concepts essentiels](User-Guide-01-Core-Concepts)
+4. [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle)
+5. [Scripting Lua](User-Guide-06-Lua-Scripting)
 
-![Vue framework](graphs/00_framework_overview.svg)
-
-![Workflow Lua JSON CLI](graphs/04_workflow_lua_json_cli.svg)
-
-![Lifecycle modèle](graphs/03_model_lifecycle.svg)
-
-![Inspection et export](graphs/10_inspection_export.svg)
-
----
-
-## 🚀 NOUVEAU — Démarrage rapide (5-10 min)
-
-**👉 Si tu débutes, commence ICI :**
-
-→ **[🚀 GET STARTED](Getting-Started-00-GET-STARTED)** — Démarrage rapide en 5 étapes
-
-- Vérifier les prérequis
-- Compiler le framework
-- Exécuter un test rapide
-- Créer ton premier modèle
-- Sauvegarder un checkpoint
-
-Puis lis dans cet ordre :
-
-1. [Compilation & dépendances détaillées](Getting-Started-02-Installation) (si problèmes de build)
-2. [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle) (comprendre create/allocate/init/forward)
-3. [API Lua de base](API-Reference-19-Globals) (ce que le runtime injecte)
-4. [Contrat de scripting officiel](API-Reference-00-Scripting-Contract) (spec commune des bridges)
-
----
-
-## 📚 Documentation complète par section
-
-## Index par tâche (guide rapide)
-
-- Vérifier que l’environnement marche
-  - Lis : [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start)
-  - Lance :
+Pour choisir un parcours adapté à votre expérience, consultez les
+[parcours d'apprentissage](Getting-Started-06-Learning-Paths).
 
 ```bash
-./bin/mimir --lua scripts/templates/template_new_model.lua
-```
-
-- Bootstrap Linux rapide (deps + CMake)
-  - Lis : [docs/01-Getting-Started/02-Installation.md](Getting-Started-02-Installation)
-  - Lance :
-
-```bash
-./config.sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j"$(nproc)"
-```
-
-- Comprendre create/build/alloc/init
-  - Lis : [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle)
-  - Lance :
-
-```bash
 ./bin/mimir --lua scripts/templates/template_new_model.lua
 ```
 
-- Démarrer rapidement avec la Pipeline API (v3.0+)
-  - Lis : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
-  - Lance :
+## Prologue
 
-```bash
-./bin/mimir --lua scripts/templates/template_pipeline_only.lua
-./bin/mimir --lua scripts/templates/template_pipeline_args.lua -- --no-train
-```
+- [Philosophie du framework](Framework-Philosophy)
+- [Guide de style de la documentation](STYLE)
+- [Notes de version](../CHANGELOG.md)
+- [Guide de contribution](Contributing-01-Contributing)
 
-- Apprendre à passer des arguments
-  - Lis : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
-  - Lance :
+## Bien démarrer
 
-```bash
-./bin/mimir --lua scripts/training/ponyxl_ddpm_train.lua -- --help
-```
+- [Démarrage rapide](Getting-Started-00-GET-STARTED)
+- [Première exécution](Getting-Started-01-Quick-Start)
+- [Installation et compilation](Getting-Started-02-Installation)
+- [Interface en ligne de commande](Getting-Started-03-CLI)
+- [Organisation du projet](Getting-Started-04-Repo-Layout)
+- [Valider l'installation](Getting-Started-05-Smoketest)
+- [Parcours par niveau](Getting-Started-06-Learning-Paths)
 
-- Éviter les OOM et stabiliser les runs
-  - Lis : [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory)
-  - Lance :
+## Concepts d'architecture
 
-```bash
-./bin/mimir --lua scripts/benchmarks/benchmark_official.lua -- --safe --iters 1
-```
+- [Vue d'ensemble du moteur](Architecture-Internals-01-Engine-Overview)
+- [Cycle de vie d'un modèle](User-Guide-02-Model-Lifecycle)
+- [Classe `Model`](Architecture-Internals-10-Model-Class)
+- [Registre et builders](Architecture-Internals-19-Models-Registry-And-Builders)
+- [Planification de l'exécution](Architecture-Internals-22-Planning)
+- [Autograd et gradients](Architecture-Internals-13-Autograd-Gradients)
 
-- Sauver/charger proprement
-  - Lis : [docs/03-API-Reference/02-Serialization.md](API-Reference-02-Serialization)
-  - Lance :
+## Les bases
 
-```bash
-./bin/mimir --lua scripts/tests/test_serialization_smoke.lua
-```
+- [Concepts essentiels](User-Guide-01-Core-Concepts)
+- [Données et datasets](User-Guide-03-Data)
+- [Entraînement](User-Guide-04-Training)
+- [Inférence](User-Guide-05-Inference)
+- [Scripting Lua](User-Guide-06-Lua-Scripting)
+- [Tokenizer et encodeur](User-Guide-07-Tokenizer-Encoder)
+- [Configuration pilotée par fichier](User-Guide-08-Config-Driven-Scripting)
+- [Checkpoints](User-Guide-08-Checkpoints)
+- [Gestion de la mémoire](User-Guide-09-Memory)
+- [Scripts et exemples](User-Guide-10-Examples)
+- [Packages d’architecture MPK](User-Guide-15-MPK)
 
-## Cheat sheet (conventions + champs importants)
+## Modèles
 
-### Conventions d’IO (noms de tenseurs)
+- [Registre des architectures](API-Reference-11-Architectures)
+- [VAE texte](User-Guide-11-VAEText)
+- [Transformer et GPT](User-Guide-12-Transformer-GPT)
+- [Modèles de diffusion](User-Guide-13-Diffusion)
+- [VAE convolutionnel](User-Guide-14-VAEConv)
 
-| Nom | Type typique | Sens |
-| --- | ---: | --- |
-| `__input__` | float *ou* ids int (selon archi) | entrée par défaut |
-| `text_ids` | ids int | entrée texte dédiée (NLP) |
-| `x` | float | sortie principale (convention) |
+## Référence de l'API Lua
 
-### Champs de config Transformer (v3.0+)
+- [Vue d'ensemble](API-Reference-00-API-Overview)
+- [Contrat du système de scripting](API-Reference-00-Scripting-Contract)
+- [Variables globales et alias](API-Reference-19-Globals)
+- [`Mimir.Model`](API-Reference-10-Model)
+- [`Mimir.Architectures`](API-Reference-11-Architectures)
+- [`Mimir.Layers`](API-Reference-18-Layers-Module)
+- [`Mimir.Tokenizer`](API-Reference-12-Tokenizer)
+- [`Mimir.Dataset`](API-Reference-13-Dataset)
+- [`Mimir.IO`](API-Reference-21-IO)
+- [Mémoire](API-Reference-14-Memory)
+- [Visualisation et monitoring](API-Reference-15-Viz-Htop)
+- [Sérialisation](API-Reference-02-Serialization)
+- [Variables d'environnement](API-Reference-22-Environment-Variables)
+- [Correspondance Lua vers C++](API-Reference-20-Lua-API-Cpp-Mapping)
 
-| Champ | Sens |
+## Runtimes et matériel
+
+- [Backends matériels](Architecture-Internals-03-Hardware-Backends)
+- [Runtimes GPU](Architecture-Internals-21-GPU-Runtimes)
+- [Accélération GPU](Advanced-05-GPU-Acceleration)
+- [Runtime allocator et scratchpads](Architecture-Internals-18-RuntimeAllocator-And-Scratchpads)
+- [Développer un runtime](Devs-04-Runtime-Development)
+
+Le routeur essaie les backends disponibles dans cet ordre : ROCm, CUDA,
+Vulkan, OpenCL, puis CPU. Le support déclaré d'une opération ne garantit pas
+qu'elle possède un kernel GPU spécialisé ; les pages runtime distinguent ces
+deux notions.
+
+## Aller plus loin
+
+- [Performance](Advanced-01-Performance)
+- [Débogage et stabilité numérique](Advanced-02-Debugging)
+- [État de préparation LLM](Advanced-03-LLM-Readiness)
+- [Carte du code source](Advanced-04-Source-Code-Map)
+- [Internals de la mémoire](Architecture-Internals-02-Memory)
+- [Layers et opérations](Architecture-Internals-14-Layers-And-Ops)
+- [Sérialisation interne](Architecture-Internals-15-Serialization-Internals)
+- [Bindings Lua internes](Architecture-Internals-17-Lua-Bindings-Internals)
+
+## Développement et extension
+
+- [Guide développeur](Devs-00-INDEX)
+- [Construire des modèles et des layers](Devs-02-Building-Models-And-Layers)
+- [Configuration et registre](Devs-03-Config-And-Registry)
+- [Contrat du système de scripting](Devs-05-Scripting-System-Contract)
+- [Ajouter une architecture et ses outils](Contributing-02-New-Architecture-And-Tools)
+- [Étendre modèles, runtimes et fonctionnalités](Contributing-03-Extending-Models-Runtimes-And-Features)
+- [Ajouter une entrée de scripting](Contributing-04-Tutorial-Add-Python-Scripting-Entry)
+
+## Tutoriels
+
+- [Tous les tutoriels](Tuto-00-INDEX)
+- [Le framework en trois étapes](Tuto-01-Cours-Framework-3-Etapes)
+- [Ajouter un modèle](Tuto-02-Tuto-Ajouter-Modele)
+- [Écrire un script Lua](Tuto-03-Tuto-Coder-Script)
+- [Ajouter ou modifier un runtime](Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime)
+- [Ajouter une opération](Tuto-05-Tuto-Ajouter-Op)
+- [Parcours complet](Tuto-06-Parcours-Complet-Framework)
+- [Valider VAEConv sans dataset](Tuto-07-Tuto-VAEConv-Sans-Dataset)
+- [Du registre au checkpoint](Tuto-08-Tuto-Registre-Pipeline-Checkpoint)
+
+## Conventions essentielles
+
+| Nom | Rôle |
 | --- | --- |
-| `seq_len` | longueur de séquence traitée |
-| `vocab_size` | taille du vocab |
-| `d_model` | dimension embedding/model |
-| `mlp_hidden` | hidden du MLP (FFN) |
-| `num_layers` | nombre de blocs |
-| `num_heads` | nombre de têtes |
+| `__input__` | Entrée par défaut, sous forme de flottants ou d'identifiants selon l'architecture |
+| `text_ids` | Entrée d'identifiants dédiée aux architectures de texte |
+| `x` | Sortie principale conventionnelle |
 
-### Legacy → moderne (scripts)
+Les sources de vérité sont le
+[registre des architectures](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp),
+les [bindings Lua](https://github.com/brit45/mimir-framework/blob/develop/src/scriptings/Lua/luaScripting/LuaScripting.cpp), la
+[classe Model](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp) et les implémentations de
+[runtimes](https://github.com/brit45/mimir-framework/blob/develop/src/runtimes).
 
-| Ancien | Nouveau | Pourquoi |
-| --- | --- | --- |
-| `max_seq_len` | `seq_len` | nom canonique registre |
-| `d_ff` | `mlp_hidden` | explicite (FFN/MLP) |
-| `embed_dim` | `d_model` | cohérent Transformer |
+## Étapes suivantes
 
-## 1) Démarrer (10 minutes)
-
-- Quick start : [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start)
-- Installer / compiler : [docs/01-Getting-Started/02-Installation.md](Getting-Started-02-Installation)
-- CLI (binaire `mimir`) : [docs/01-Getting-Started/03-CLI.md](Getting-Started-03-CLI)
-- Organisation du repo : [docs/01-Getting-Started/04-Repo-Layout.md](Getting-Started-04-Repo-Layout)
-- Smoketest (valider l’environnement rapidement) : [docs/01-Getting-Started/05-Smoketest.md](Getting-Started-05-Smoketest)
-
-Parcours conseillé si tu reviens sur le projet après plusieurs semaines :
-
-1. valide le binaire avec le smoketest,
-2. relis le lifecycle modèle,
-3. seulement ensuite ouvre la référence API détaillée.
-
-## 2) Utiliser le framework
-
-- Concepts essentiels : [docs/02-User-Guide/01-Core-Concepts.md](User-Guide-01-Core-Concepts)
-- Workflow modèle (create/build/allocate/forward/backward) : [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle)
-- Données & datasets : [docs/02-User-Guide/03-Data.md](User-Guide-03-Data)
-- Entraînement : [docs/02-User-Guide/04-Training.md](User-Guide-04-Training)
-- Inférence : [docs/02-User-Guide/05-Inference.md](User-Guide-05-Inference)
-- Scripting Lua (args, globals) : [docs/02-User-Guide/06-Lua-Scripting.md](User-Guide-06-Lua-Scripting)
-- Tokenizer & ConditioningEncoder : [docs/02-User-Guide/07-Tokenizer-Encoder.md](User-Guide-07-Tokenizer-Encoder)
-- Checkpoints / reprise : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
-- Analyse d’un artefact modèle sur disque (SafeTensors / RawFolder / DebugJson) : [docs/02-User-Guide/08-Checkpoints.md](User-Guide-08-Checkpoints)
-- Mémoire (Allocator, MemoryGuard) : [docs/02-User-Guide/09-Memory.md](User-Guide-09-Memory)
-- Scripts d’exemples : [docs/02-User-Guide/10-Examples.md](User-Guide-10-Examples)
-- **Config-driven scripting** (`--conf` mode, workflows, automation) : [docs/02-User-Guide/08-Config-Driven-Scripting.md](User-Guide-08-Config-Driven-Scripting)
-- Scripts d'exemples : [docs/02-User-Guide/10-Examples.md](User-Guide-10-Examples)
-- Tutoriel VAEText : [docs/02-User-Guide/11-VAEText.md](User-Guide-11-VAEText)
-- Tutoriel Transformer/GPT : [docs/02-User-Guide/12-Transformer-GPT.md](User-Guide-12-Transformer-GPT)
-- Tutoriel diffusion (PonyXL/SD3.5) : [docs/02-User-Guide/13-Diffusion.md](User-Guide-13-Diffusion)
-
-## 3) Référence API
-
-- Vue d’ensemble API Lua : [docs/03-API-Reference/00-API-Overview.md](API-Reference-00-API-Overview)
-- Layers (statut, paramètres, compat) : [docs/03-API-Reference/01-Layers.md](API-Reference-01-Layers)
-- Sérialisation (save/load, formats, checksums) : [docs/03-API-Reference/02-Serialization.md](API-Reference-02-Serialization)
-- `Mimir.Model` : [docs/03-API-Reference/10-Model.md](API-Reference-10-Model)
-- `Mimir.Architectures` : [docs/03-API-Reference/11-Architectures.md](API-Reference-11-Architectures)
-- `Mimir.Tokenizer` : [docs/03-API-Reference/12-Tokenizer.md](API-Reference-12-Tokenizer)
-- `Mimir.Dataset` : [docs/03-API-Reference/13-Dataset.md](API-Reference-13-Dataset)
-- Mémoire / allocator : [docs/03-API-Reference/14-Memory.md](API-Reference-14-Memory)
-- Visualisation & monitoring : [docs/03-API-Reference/15-Viz-Htop.md](API-Reference-15-Viz-Htop)
-- Sérialisation (détaillé) : [docs/03-API-Reference/16-Serialization.md](API-Reference-16-Serialization)
-- `Mimir.NeuroPulse` : [docs/03-API-Reference/17-NeuroPulse.md](API-Reference-17-NeuroPulse)
-- `Mimir.Layers` (ops) : [docs/03-API-Reference/18-Layers-Module.md](API-Reference-18-Layers-Module)
-- `Mimir.IO` (I/O images) : [docs/03-API-Reference/21-IO.md](API-Reference-21-IO)
-- Variables d'environnement (`MIMIR_*`) : [docs/03-API-Reference/22-Environment-Variables.md](API-Reference-22-Environment-Variables)
-- Globals & aliases : [docs/03-API-Reference/19-Globals.md](API-Reference-19-Globals)
-- Mapping Lua ↔ C++ (sommaire) : [docs/03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping)
-
-## 🆕 Nouveautés de la série 3.0 (résumé)
-
-| Quoi | Où |
-| --- | --- |
-| Nouveau module `Mimir.IO` (lecture image RGB u8) | [03-API-Reference/21-IO.md](API-Reference-21-IO) |
-| `Mimir.Model.create_from_config(full_cfg)` | [03-API-Reference/10-Model.md](API-Reference-10-Model) |
-| `Mimir.Model.dtype()` / dtype setter | [03-API-Reference/10-Model.md](API-Reference-10-Model) |
-| Alias `Mimir.model` (lowercase) | [03-API-Reference/19-Globals.md](API-Reference-19-Globals) |
-| Helpers PonyXL-DDPM (train/val/viz/text2img/vae_scale) | [03-API-Reference/20-Lua-API-Cpp-Mapping.md](API-Reference-20-Lua-API-Cpp-Mapping) |
-| Nouveaux templates : `template_pipeline_only.lua` + `template_pipeline_args.lua` | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/develop/scripts/README.md) |
-| pipeline_api.lua : dtype robuste (Mimir.model / Mimir.Model) | [scripts/README.md](https://github.com/brit45/mimir-framework/blob/develop/scripts/README.md) |
-| Détection hardware au démarrage (AVX2/FMA/F16C/BMI2 + CUDA/ROCm) | `bin/mimir --help` |
-
-Pour éviter les confusions avec l’ancienne doc : certains paragraphes parlent encore de fonctionnalités “nouvelles en v3.0”. Lis cela comme “introduit dans la branche 3.x, toujours valable sur la version courante”, et non comme une indication que la version courante serait restée sur la première release de cette branche.
-
-## 4) Internals (comment ça marche)
-
-- Index internals (étendu) : [docs/04-Architecture-Internals/00-Internals-Index.md](Architecture-Internals-00-Internals-Index)
-- Moteur d’exécution : [docs/04-Architecture-Internals/01-Engine-Overview.md](Architecture-Internals-01-Engine-Overview)
-- Mémoire & allocateur : [docs/04-Architecture-Internals/02-Memory.md](Architecture-Internals-02-Memory)
-- Backends hardware (CPU/Vulkan/OpenCL) : [docs/04-Architecture-Internals/03-Hardware-Backends.md](Architecture-Internals-03-Hardware-Backends)
-- Monitoring (Htop/SFML/threads) : [docs/04-Architecture-Internals/04-Monitoring-Htop-Visualizer.md](Architecture-Internals-04-Monitoring-Htop-Visualizer)
-- AdvancedRAMManager (cache/compression/spill) : [docs/04-Architecture-Internals/05-AdvancedRAMManager.md](Architecture-Internals-05-AdvancedRAMManager)
-- Classe `Model` (C++) : [docs/04-Architecture-Internals/10-Model-Class.md](Architecture-Internals-10-Model-Class)
-- Helpers C++ (`Helpers.hpp`) : [docs/04-Architecture-Internals/11-Helpers.md](Architecture-Internals-11-Helpers)
-- Stockage `tensor` + alloc dynamique : [docs/04-Architecture-Internals/12-Tensor-Storage.md](Architecture-Internals-12-Tensor-Storage)
-- Autograd / gradients / backward : [docs/04-Architecture-Internals/13-Autograd-Gradients.md](Architecture-Internals-13-Autograd-Gradients)
-- Layers / `LayerOps` / layouts : [docs/04-Architecture-Internals/14-Layers-And-Ops.md](Architecture-Internals-14-Layers-And-Ops)
-- Sérialisation (implémentation) : [docs/04-Architecture-Internals/15-Serialization-Internals.md](Architecture-Internals-15-Serialization-Internals)
-- Tokenizer / ConditioningEncoder (implémentation) : [docs/04-Architecture-Internals/16-Tokenizer-Encoder-Internals.md](Architecture-Internals-16-Tokenizer-Encoder-Internals)
-- Bindings Lua (implémentation) : [docs/04-Architecture-Internals/17-Lua-Bindings-Internals.md](Architecture-Internals-17-Lua-Bindings-Internals)
-- RuntimeAllocator / scratchpads : [docs/04-Architecture-Internals/18-RuntimeAllocator-And-Scratchpads.md](Architecture-Internals-18-RuntimeAllocator-And-Scratchpads)
-- Registre modèles / builders : [docs/04-Architecture-Internals/19-Models-Registry-And-Builders.md](Architecture-Internals-19-Models-Registry-And-Builders)
-- CLI / entry points : [docs/04-Architecture-Internals/20-CLI-EntryPoints.md](Architecture-Internals-20-CLI-EntryPoints)
-
-## 5) Performance
-
-- Performance & tuning CPU : [docs/05-Advanced/01-Performance.md](Advanced-01-Performance)
-- Debug & stabilité numérique : [docs/05-Advanced/02-Debugging.md](Advanced-02-Debugging)
-- Analyse modèle (outil `analyze_model.lua`, graphe Mermaid Markdown) : [docs/05-Advanced/02-Debugging.md](Advanced-02-Debugging)
-- LLM (état / manque / roadmap) : [docs/05-Advanced/03-LLM-Readiness.md](Advanced-03-LLM-Readiness)
-- Carte du code source (C/C++, fichier par fichier) : [docs/05-Advanced/04-Source-Code-Map.md](Advanced-04-Source-Code-Map)
-
-## 6) Contribution
-
-- Contribuer : [docs/06-Contributing/01-Contributing.md](Contributing-01-Contributing)
-- Ajouter une architecture + registre + script Lua + outils : [docs/06-Contributing/02-New-Architecture-And-Tools.md](Contributing-02-New-Architecture-And-Tools)
-- Chapitre développeur complet (models, runtimes, features, scripting multi-langage) : [docs/06-Contributing/03-Extending-Models-Runtimes-And-Features.md](Contributing-03-Extending-Models-Runtimes-And-Features)
-- Tutoriel pas-à-pas: ajouter une entrée Python (transposable Ruby/JS/Perl/Java/Rust) : [docs/06-Contributing/04-Tutorial-Add-Python-Scripting-Entry.md](Contributing-04-Tutorial-Add-Python-Scripting-Entry)
-
-## 7) Devs (guide d'implémentation)
-
-- Index développeur : [docs/07-Devs/00-INDEX.md](Devs-00-INDEX)
-- Fonctionnement du framework : [docs/07-Devs/01-How-The-Framework-Works.md](Devs-01-How-The-Framework-Works)
-- Construire un modèle (model.push + wiring C/C++) : [docs/07-Devs/02-Building-Models-And-Layers.md](Devs-02-Building-Models-And-Layers)
-- Config + registre d'architectures : [docs/07-Devs/03-Config-And-Registry.md](Devs-03-Config-And-Registry)
-- Modifier / ajouter un runtime : [docs/07-Devs/04-Runtime-Development.md](Devs-04-Runtime-Development)
-- Contrat API scripting inter-langages : [docs/07-Devs/05-Scripting-System-Contract.md](Devs-05-Scripting-System-Contract)
-
-## 8) Tuto
-
-- Index tuto : [docs/08-Tuto/00-INDEX.md](Tuto-00-INDEX)
-- Cours framework en 3 etapes (debutant -> etudiant -> avance) : [docs/08-Tuto/01-Cours-Framework-3-Etapes.md](Tuto-01-Cours-Framework-3-Etapes)
-
-## Convention de noms
-
-- `__input__` : entrée float par défaut (ou ids int selon l’archi)
-- `text_ids` : entrée ids int pour les architectures NLP qui consomment un Embedding
-- `x` : sortie float principale du modèle (convention dans les architectures)
-
-## Où est la “vérité” ?
-
-- Contrat API scripting (globals/aliases partagés) : [src/scriptings/ScriptingContext.hpp](https://github.com/brit45/mimir-framework/blob/develop/src/scriptings/ScriptingContext.hpp)
-- API Lua exportée (implémentation) : [src/scriptings/Lua/luaScripting/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/scriptings/Lua/luaScripting/LuaScripting.cpp)
-- Moteur et exécution des layers : [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp)
-- Registre des architectures : [src/Models/Registry/ModelArchitectures.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp)
-- Tokenizer/ConditioningEncoder : [src/Tokenizer.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Tokenizer.cpp), [src/Encoder.cpp](https://github.com/brit45/mimir-framework/blob/develop/src/Encoder.cpp)
+Pour une première utilisation, poursuivez avec le
+[démarrage rapide](Getting-Started-00-GET-STARTED). Pour contribuer au
+moteur, commencez par la [vue d'ensemble interne](Architecture-Internals-00-Internals-Index).

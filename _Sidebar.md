@@ -9,6 +9,7 @@
 - [[CLI|Getting-Started-03-CLI]]
 - [[GET STARTED|Getting-Started-00-GET-STARTED]]
 - [[Installation|Getting-Started-02-Installation]]
+- [[Learning Paths|Getting-Started-06-Learning-Paths]]
 - [[Quick Start|Getting-Started-01-Quick-Start]]
 - [[Repo Layout|Getting-Started-04-Repo-Layout]]
 - [[Smoketest|Getting-Started-05-Smoketest]]
@@ -24,9 +25,11 @@
 - [[Lua Scripting|User-Guide-06-Lua-Scripting]]
 - [[Memory|User-Guide-09-Memory]]
 - [[Model Lifecycle|User-Guide-02-Model-Lifecycle]]
+- [[MPK|User-Guide-15-MPK]]
 - [[Tokenizer Encoder|User-Guide-07-Tokenizer-Encoder]]
 - [[Training|User-Guide-04-Training]]
 - [[Transformer GPT|User-Guide-12-Transformer-GPT]]
+- [[VAEConv|User-Guide-14-VAEConv]]
 - [[VAEText|User-Guide-11-VAEText]]
 
 ### API Reference
@@ -41,7 +44,6 @@
 - [[Lua API Cpp Mapping|API-Reference-20-Lua-API-Cpp-Mapping]]
 - [[Memory|API-Reference-14-Memory]]
 - [[Model|API-Reference-10-Model]]
-- [[NeuroPulse|API-Reference-17-NeuroPulse]]
 - [[Scripting Contract|API-Reference-00-Scripting-Contract]]
 - [[Serialization|API-Reference-02-Serialization]]
 - [[Serialization|API-Reference-16-Serialization]]
@@ -95,10 +97,13 @@
 ### Tuto
 - [[Cours Framework 3 Etapes|Tuto-01-Cours-Framework-3-Etapes]]
 - [[INDEX|Tuto-00-INDEX]]
+- [[Parcours Complet Framework|Tuto-06-Parcours-Complet-Framework]]
 - [[Tuto Ajouter Modele|Tuto-02-Tuto-Ajouter-Modele]]
 - [[Tuto Ajouter Op|Tuto-05-Tuto-Ajouter-Op]]
 - [[Tuto Coder Script|Tuto-03-Tuto-Coder-Script]]
 - [[Tuto Modifier Ou Ajouter Runtime|Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime]]
+- [[Tuto Registre Pipeline Checkpoint|Tuto-08-Tuto-Registre-Pipeline-Checkpoint]]
+- [[Tuto VAEConv Sans Dataset|Tuto-07-Tuto-VAEConv-Sans-Dataset]]
 
 ### docs_archive
 - [[02 14 / docs / Advanced / BENCHMARKS_MIGRATION|docs_archive-02-14-docs-Advanced-BENCHMARKS_MIGRATION]]

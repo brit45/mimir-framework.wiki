@@ -1,35 +1,49 @@
-# Tuto - Index
+# Tutoriels
 
-## Pour qui
+Les tutoriels Mímir partent d'un résultat concret et expliquent progressivement
+les mécanismes utilisés. Commencez par le parcours général si vous découvrez le
+framework, puis choisissez un guide selon ce que vous souhaitez construire.
 
-Debutants, etudiants et profils avances qui veulent progresser par niveaux.
+## Apprendre Mímir
 
-## Objectif
+- [Le framework en trois étapes](Tuto-01-Cours-Framework-3-Etapes) propose un
+  parcours débutant, intermédiaire et avancé.
+- [Parcours complet du framework](Tuto-06-Parcours-Complet-Framework) relie
+  modèles, scripts, registre, runtimes et sérialisation.
+- [Parcours par niveau](Getting-Started-06-Learning-Paths) aide à
+  sélectionner les pages adaptées à votre expérience.
 
-Donner un parcours simple en 3 etapes pour apprendre le framework Mimir.
+## Modèles et scripts
+
+- [Ajouter un modèle](Tuto-02-Tuto-Ajouter-Modele)
+- [Écrire un script Lua](Tuto-03-Tuto-Coder-Script)
+- [Du registre au checkpoint](Tuto-08-Tuto-Registre-Pipeline-Checkpoint)
+- [Valider VAEConv et son prior appris sans dataset](Tuto-07-Tuto-VAEConv-Sans-Dataset)
+
+## Moteur et runtimes
+
+- [Modifier ou ajouter un runtime](Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime)
+- [Ajouter une opération](Tuto-05-Tuto-Ajouter-Op)
+
+> **Note**
+> Les tutoriels VAEConv et registre/checkpoint n'utilisent aucun dataset. Les
+> autres tutoriels indiquent leurs dépendances dans leurs prérequis.
 
 ## Avant de commencer
 
-Avoir compile le binaire `mimir` et verifier que le smoketest passe.
+Compilez Mímir et validez le binaire :
 
-## Résultat attendu
+```bash
+./bin/mimir --help
+./bin/mimir --lua scripts/tests/test_serialization_smoke.lua
+```
 
-Tu sais choisir le bon niveau, suivre un plan concret, puis passer au niveau suivant.
+Si cette commande échoue, revenez au
+[guide d'installation](Getting-Started-02-Installation) ou au
+[smoketest](Getting-Started-05-Smoketest).
 
-## Parcours
+## Étapes suivantes
 
-- Cours en 3 etapes : [docs/08-Tuto/01-Cours-Framework-3-Etapes.md](Tuto-01-Cours-Framework-3-Etapes)
-- Parcours numerote 1 a 5 inclus dans la page du cours
-
-## Tutos pratiques
-
-- Ajouter un modele : [docs/08-Tuto/02-Tuto-Ajouter-Modele.md](Tuto-02-Tuto-Ajouter-Modele)
-- Coder un script : [docs/08-Tuto/03-Tuto-Coder-Script.md](Tuto-03-Tuto-Coder-Script)
-- Modifier ou ajouter un runtime : [docs/08-Tuto/04-Tuto-Modifier-Ou-Ajouter-Runtime.md](Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime)
-- Ajouter une OPs : [docs/08-Tuto/05-Tuto-Ajouter-Op.md](Tuto-05-Tuto-Ajouter-Op)
-
-## Prerequis recommandes
-
-1. Quick start : [docs/01-Getting-Started/01-Quick-Start.md](Getting-Started-01-Quick-Start)
-2. Lifecycle modele : [docs/02-User-Guide/02-Model-Lifecycle.md](User-Guide-02-Model-Lifecycle)
-3. API overview : [docs/03-API-Reference/00-API-Overview.md](API-Reference-00-API-Overview)
+Pour comprendre les API utilisées par les tutoriels, consultez la
+[référence Lua](API-Reference-00-API-Overview). Pour modifier le code
+C++, poursuivez avec le [guide développeur](Devs-00-INDEX).
