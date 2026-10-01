@@ -3,6 +3,7 @@
 
 ### General
 - [[Framework Philosophy|Framework-Philosophy]]
+- [[PROJECT STATUS|PROJECT-STATUS]]
 - [[STYLE|STYLE]]
 
 ### Getting Started
@@ -26,11 +27,13 @@
 - [[Memory|User-Guide-09-Memory]]
 - [[Model Lifecycle|User-Guide-02-Model-Lifecycle]]
 - [[MPK|User-Guide-15-MPK]]
+- [[Show Graph Metrics|User-Guide-16-Show-Graph-Metrics]]
 - [[Tokenizer Encoder|User-Guide-07-Tokenizer-Encoder]]
 - [[Training|User-Guide-04-Training]]
 - [[Transformer GPT|User-Guide-12-Transformer-GPT]]
 - [[VAEConv|User-Guide-14-VAEConv]]
 - [[VAEText|User-Guide-11-VAEText]]
+- [[Viz Backends|User-Guide-17-Viz-Backends]]
 
 ### API Reference
 - [[API Overview|API-Reference-00-API-Overview]]
@@ -73,6 +76,7 @@
 
 ### Advanced
 - [[Debugging|Advanced-02-Debugging]]
+- [[FPGA iCESugar Pro Runtime Study|Advanced-06-FPGA-iCESugar-Pro-Runtime-Study]]
 - [[GPU Acceleration|Advanced-05-GPU-Acceleration]]
 - [[LLM Readiness|Advanced-03-LLM-Readiness]]
 - [[Performance|Advanced-01-Performance]]
@@ -82,6 +86,7 @@
 - [[Contributing|Contributing-01-Contributing]]
 - [[Extending Models Runtimes And Features|Contributing-03-Extending-Models-Runtimes-And-Features]]
 - [[New Architecture And Tools|Contributing-02-New-Architecture-And-Tools]]
+- [[Publishing GitHub|Contributing-05-Publishing-GitHub]]
 - [[Tutorial Add Python Scripting Entry|Contributing-04-Tutorial-Add-Python-Scripting-Entry]]
 
 ### Devs
@@ -101,6 +106,7 @@
 - [[Tuto Ajouter Modele|Tuto-02-Tuto-Ajouter-Modele]]
 - [[Tuto Ajouter Op|Tuto-05-Tuto-Ajouter-Op]]
 - [[Tuto Coder Script|Tuto-03-Tuto-Coder-Script]]
+- [[Tuto Creer MPK|Tuto-09-Tuto-Creer-MPK]]
 - [[Tuto Modifier Ou Ajouter Runtime|Tuto-04-Tuto-Modifier-Ou-Ajouter-Runtime]]
 - [[Tuto Registre Pipeline Checkpoint|Tuto-08-Tuto-Registre-Pipeline-Checkpoint]]
 - [[Tuto VAEConv Sans Dataset|Tuto-07-Tuto-VAEConv-Sans-Dataset]]

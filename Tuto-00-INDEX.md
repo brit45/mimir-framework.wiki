@@ -18,6 +18,8 @@ framework, puis choisissez un guide selon ce que vous souhaitez construire.
 - [Ajouter un modèle](Tuto-02-Tuto-Ajouter-Modele)
 - [Écrire un script Lua](Tuto-03-Tuto-Coder-Script)
 - [Du registre au checkpoint](Tuto-08-Tuto-Registre-Pipeline-Checkpoint)
+- [Créer et inspecter un package MPK](Tuto-09-Tuto-Creer-MPK)
+- [Rendre un run reproductible avec JSON et `env`](User-Guide-08-Config-Driven-Scripting)
 - [Valider VAEConv et son prior appris sans dataset](Tuto-07-Tuto-VAEConv-Sans-Dataset)
 
 ## Moteur et runtimes

@@ -19,6 +19,8 @@ Compléments développeurs :
 - Ajouter une architecture + registry + script Lua + outils : [docs/06-Contributing/02-New-Architecture-And-Tools.md](Contributing-02-New-Architecture-And-Tools)
 - Chapitre complet (models, runtimes, features, scripting multi-langage) : [docs/06-Contributing/03-Extending-Models-Runtimes-And-Features.md](Contributing-03-Extending-Models-Runtimes-And-Features)
 - Tutoriel pas-à-pas (ajouter une entrée Python, transposable Ruby/JS/Perl/Java/Rust) : [docs/06-Contributing/04-Tutorial-Add-Python-Scripting-Entry.md](Contributing-04-Tutorial-Add-Python-Scripting-Entry)
+- Audit, nettoyage et pull request publique : [Préparer une publication GitHub](Contributing-05-Publishing-GitHub)
+- Maturité vérifiée des composants : [État réel du projet](PROJECT-STATUS)
 
 ## Philosophie
 

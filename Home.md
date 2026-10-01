@@ -47,6 +47,7 @@ cmake --build build -j"$(nproc)"
 
 ## Prologue
 
+- [État réel du projet et matrice de maturité](PROJECT-STATUS)
 - [Philosophie du framework](Framework-Philosophy)
 - [Guide de style de la documentation](STYLE)
 - [Notes de version](../CHANGELOG.md)
@@ -84,6 +85,7 @@ cmake --build build -j"$(nproc)"
 - [Gestion de la mémoire](User-Guide-09-Memory)
 - [Scripts et exemples](User-Guide-10-Examples)
 - [Packages d’architecture MPK](User-Guide-15-MPK)
+- [Rapports Show-Graph et métriques](User-Guide-16-Show-Graph-Metrics)
 
 ## Modèles
 
@@ -106,6 +108,7 @@ cmake --build build -j"$(nproc)"
 - [`Mimir.IO`](API-Reference-21-IO)
 - [Mémoire](API-Reference-14-Memory)
 - [Visualisation et monitoring](API-Reference-15-Viz-Htop)
+- [Interfaces Viz : SFML, Qt, GTK, Web](User-Guide-17-Viz-Backends)
 - [Sérialisation](API-Reference-02-Serialization)
 - [Variables d'environnement](API-Reference-22-Environment-Variables)
 - [Correspondance Lua vers C++](API-Reference-20-Lua-API-Cpp-Mapping)
@@ -115,6 +118,7 @@ cmake --build build -j"$(nproc)"
 - [Backends matériels](Architecture-Internals-03-Hardware-Backends)
 - [Runtimes GPU](Architecture-Internals-21-GPU-Runtimes)
 - [Accélération GPU](Advanced-05-GPU-Acceleration)
+- [Étude du runtime FPGA iCESugar Pro](Advanced-06-FPGA-iCESugar-Pro-Runtime-Study)
 - [Runtime allocator et scratchpads](Architecture-Internals-18-RuntimeAllocator-And-Scratchpads)
 - [Développer un runtime](Devs-04-Runtime-Development)
 
@@ -143,6 +147,7 @@ deux notions.
 - [Ajouter une architecture et ses outils](Contributing-02-New-Architecture-And-Tools)
 - [Étendre modèles, runtimes et fonctionnalités](Contributing-03-Extending-Models-Runtimes-And-Features)
 - [Ajouter une entrée de scripting](Contributing-04-Tutorial-Add-Python-Scripting-Entry)
+- [Préparer une publication GitHub](Contributing-05-Publishing-GitHub)
 
 ## Tutoriels
 
@@ -155,6 +160,7 @@ deux notions.
 - [Parcours complet](Tuto-06-Parcours-Complet-Framework)
 - [Valider VAEConv sans dataset](Tuto-07-Tuto-VAEConv-Sans-Dataset)
 - [Du registre au checkpoint](Tuto-08-Tuto-Registre-Pipeline-Checkpoint)
+- [Créer et inspecter un package MPK](Tuto-09-Tuto-Creer-MPK)
 
 ## Conventions essentielles
 
