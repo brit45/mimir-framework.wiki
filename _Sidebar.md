@@ -24,6 +24,7 @@
 - [[Examples|User-Guide-10-Examples]]
 - [[Inference|User-Guide-05-Inference]]
 - [[Lua Scripting|User-Guide-06-Lua-Scripting]]
+- [[Medical Detection|User-Guide-10-Medical-Detection]]
 - [[Memory|User-Guide-09-Memory]]
 - [[Model Lifecycle|User-Guide-02-Model-Lifecycle]]
 - [[MPK|User-Guide-15-MPK]]
@@ -42,6 +43,7 @@
 - [[Environment Variables|API-Reference-22-Environment-Variables]]
 - [[Globals|API-Reference-19-Globals]]
 - [[IO|API-Reference-21-IO]]
+- [[JavaScript API|API-Reference-21-JavaScript-API]]
 - [[Layers|API-Reference-01-Layers]]
 - [[Layers Module|API-Reference-18-Layers-Module]]
 - [[Lua API Cpp Mapping|API-Reference-20-Lua-API-Cpp-Mapping]]
@@ -75,6 +77,7 @@
 - [[Tokenizer Encoder Internals|Architecture-Internals-16-Tokenizer-Encoder-Internals]]
 
 ### Advanced
+- [[Colab Benchmarks|Advanced-07-Colab-Benchmarks]]
 - [[Debugging|Advanced-02-Debugging]]
 - [[FPGA iCESugar Pro Runtime Study|Advanced-06-FPGA-iCESugar-Pro-Runtime-Study]]
 - [[GPU Acceleration|Advanced-05-GPU-Acceleration]]

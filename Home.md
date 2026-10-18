@@ -111,6 +111,7 @@ cmake --build build -j"$(nproc)"
 - [Interfaces Viz : SFML, Qt, GTK, Web](User-Guide-17-Viz-Backends)
 - [Sérialisation](API-Reference-02-Serialization)
 - [Variables d'environnement](API-Reference-22-Environment-Variables)
+- [Bridge JavaScript](API-Reference-21-JavaScript-API)
 - [Correspondance Lua vers C++](API-Reference-20-Lua-API-Cpp-Mapping)
 
 ## Runtimes et matériel
@@ -127,9 +128,15 @@ Vulkan, OpenCL, puis CPU. Le support déclaré d'une opération ne garantit pas
 qu'elle possède un kernel GPU spécialisé ; les pages runtime distinguent ces
 deux notions.
 
+CPU, Vulkan et OpenCL couvrent 72 types exécutables en forward et 73 en
+backward. [NMS](API-Reference-01-Layers#contrat-de-nms) possède un backward
+stop-gradient sur CPU, CUDA, Vulkan et OpenCL. Les kernels de référence GPU
+complètent la couverture ; ils ne garantissent pas une amélioration de vitesse.
+
 ## Aller plus loin
 
 - [Performance](Advanced-01-Performance)
+- [Benchmarks Colab : profils, runtimes et mesures](Advanced-07-Colab-Benchmarks)
 - [Débogage et stabilité numérique](Advanced-02-Debugging)
 - [État de préparation LLM](Advanced-03-LLM-Readiness)
 - [Carte du code source](Advanced-04-Source-Code-Map)
