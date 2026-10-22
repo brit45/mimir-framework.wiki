@@ -154,7 +154,7 @@ Avantages :
 
 ### 3.2 Avec parseur d'arguments (template complet)
 
-Voir [scripts/templates/template_pipeline_args.lua](https://github.com/brit45/mimir-framework/blob/main/scripts/templates/template_pipeline_args.lua) pour un exemple complet avec `--from-registry` et `--arch`.
+Voir [scripts/templates/template_pipeline_args.lua](https://github.com/brit45/mimir-framework/blob/develop/scripts/templates/template_pipeline_args.lua) pour un exemple complet avec `--from-registry` et `--arch`.
 
 Usage :
 
