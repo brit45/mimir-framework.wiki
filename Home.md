@@ -178,10 +178,10 @@ complètent la couverture ; ils ne garantissent pas une amélioration de vitesse
 | `x` | Sortie principale conventionnelle |
 
 Les sources de vérité sont le
-[registre des architectures](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp),
-les [bindings Lua](https://github.com/brit45/mimir-framework/blob/develop/src/scriptings/Lua/luaScripting/LuaScripting.cpp), la
-[classe Model](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp) et les implémentations de
-[runtimes](https://github.com/brit45/mimir-framework/blob/develop/src/runtimes).
+[registre des architectures](https://github.com/brit45/mimir-framework/blob/main/src/Models/Registry/ModelArchitectures.cpp),
+les [bindings Lua](https://github.com/brit45/mimir-framework/blob/main/src/scriptings/Lua/luaScripting/LuaScripting.cpp), la
+[classe Model](https://github.com/brit45/mimir-framework/blob/main/src/Model.cpp) et les implémentations de
+[runtimes](https://github.com/brit45/mimir-framework/blob/main/src/runtimes).
 
 ## Étapes suivantes
 
