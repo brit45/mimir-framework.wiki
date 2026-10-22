@@ -416,7 +416,7 @@ et des tests correspondants ; son exécution sur GPU NVIDIA reste à valider.
 Ces résultats prouvent la conformité et le routage, sans mesure de performance.
 
 Voir aussi [le contrat NMS](API-Reference-01-Layers#contrat-de-nms)
-et [les sources portables](https://github.com/brit45/mimir-framework/blob/develop/src/runtimes/portable/README.md).
+et [les sources portables](https://github.com/brit45/mimir-framework/blob/main/src/runtimes/portable/README.md).
 
 
 ### Benchmarks Colab et validation du 18 octobre 2026
