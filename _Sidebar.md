@@ -90,6 +90,7 @@
 - [[Extending Models Runtimes And Features|Contributing-03-Extending-Models-Runtimes-And-Features]]
 - [[New Architecture And Tools|Contributing-02-New-Architecture-And-Tools]]
 - [[Publishing GitHub|Contributing-05-Publishing-GitHub]]
+- [[Release Validation|Contributing-08-Release-Validation]]
 - [[Tutorial Add Python Scripting Entry|Contributing-04-Tutorial-Add-Python-Scripting-Entry]]
 
 ### Devs
