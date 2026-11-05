@@ -76,6 +76,7 @@ cmake --build build -j"$(nproc)"
 
 - [Concepts essentiels](User-Guide-01-Core-Concepts)
 - [Données et datasets](User-Guide-03-Data)
+- [Atelier d’annotation de datasets](../annotator/README.md)
 - [Entraînement](User-Guide-04-Training)
 - [Inférence](User-Guide-05-Inference)
 - [Scripting Lua](User-Guide-06-Lua-Scripting)
@@ -91,6 +92,7 @@ cmake --build build -j"$(nproc)"
 
 - [Registre des architectures](API-Reference-11-Architectures)
 - [VAE texte](User-Guide-11-VAEText)
+- [Encodeur T5 pour Lumen](User-Guide-16-T5)
 - [Transformer et GPT](User-Guide-12-Transformer-GPT)
 - [Modèles de diffusion](User-Guide-13-Diffusion)
 - [VAE convolutionnel](User-Guide-14-VAEConv)

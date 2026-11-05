@@ -29,6 +29,7 @@
 - [[Model Lifecycle|User-Guide-02-Model-Lifecycle]]
 - [[MPK|User-Guide-15-MPK]]
 - [[Show Graph Metrics|User-Guide-16-Show-Graph-Metrics]]
+- [[T5|User-Guide-16-T5]]
 - [[Tokenizer Encoder|User-Guide-07-Tokenizer-Encoder]]
 - [[Training|User-Guide-04-Training]]
 - [[Transformer GPT|User-Guide-12-Transformer-GPT]]
