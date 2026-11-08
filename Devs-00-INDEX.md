@@ -11,6 +11,10 @@ et relie chaque mécanisme à ses sources de vérité.
 
 ## Parcours recommandé
 
+Commencez par le [contrat des architectures](Devs-08-Architecture-Contract) :
+graphe DL dans une classe C++ dérivée de `Model`, scripts pour l’orchestration,
+MPK comme alternative expérimentale non entièrement exploitable en production.
+
 1. [Comprendre le fonctionnement du framework](Devs-01-How-The-Framework-Works)
 2. [Construire des modèles et des layers](Devs-02-Building-Models-And-Layers)
 3. [Comprendre la configuration et le registre](Devs-03-Config-And-Registry)
@@ -23,6 +27,7 @@ le refuser afin que le routeur puisse essayer le backend suivant.
 
 ## Modèles et configuration
 
+- [Contrat de définition des architectures](Devs-08-Architecture-Contract)
 - [Construction de modèles et de layers](Devs-02-Building-Models-And-Layers)
 - [Configuration et registre](Devs-03-Config-And-Registry)
 - [Ajouter une architecture et ses outils](Contributing-02-New-Architecture-And-Tools)
@@ -51,6 +56,9 @@ le refuser afin que le routeur puisse essayer le backend suivant.
 | Bridge Lua | `src/scriptings/Lua/luaScripting/` |
 
 ## Étapes suivantes
+
+Les [tutoriels par niveau](Tuto-00-INDEX) relient ces références à des
+ateliers guidés, de la première exécution au développement de kernels.
 
 Consultez l'[index des internals](Architecture-Internals-00-Internals-Index)
 pour étudier l'implémentation composant par composant, ou le
