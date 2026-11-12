@@ -43,7 +43,8 @@ Pour choisir un parcours adapté à votre expérience, consultez les
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
   -DMIMIR_VIZ_BACKEND=NONE -DENABLE_VULKAN=OFF -DENABLE_OPENCL=OFF
 cmake --build build --parallel 2
-./run_mimir.sh --lua scripts/examples/inspect_vae_conv.lua
+MIMIR_EXECUTABLE="$PWD/build/bin/mimir" \
+  ./run_mimir.sh --lua scripts/examples/inspect_vae_conv.lua
 ```
 
 ## Prologue
@@ -151,6 +152,9 @@ complètent la couverture ; ils ne garantissent pas une amélioration de vitesse
 ## Aller plus loin
 
 - [Performance](Advanced-01-Performance)
+- [Préchargement et conversion anticipée des datasets](API-Reference-13-Dataset#préchargement-en-arrière-plan)
+- [Mesures des projections, attentions et runtimes](Architecture-Internals-Runtime-Dimensions-20261112)
+- [Mesures du lecteur de dataset](Architecture-Internals-Runtime-Dataset-Prefetch-20261112)
 - [Benchmarks Colab : profils, runtimes et mesures](Advanced-07-Colab-Benchmarks)
 - [Débogage et stabilité numérique](Advanced-02-Debugging)
 - [État de préparation LLM](Advanced-03-LLM-Readiness)
