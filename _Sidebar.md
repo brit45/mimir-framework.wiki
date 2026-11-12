@@ -51,6 +51,7 @@
 - [[Lua API Cpp Mapping|API-Reference-20-Lua-API-Cpp-Mapping]]
 - [[Memory|API-Reference-14-Memory]]
 - [[Model|API-Reference-10-Model]]
+- [[Rust API|API-Reference-23-Rust-API]]
 - [[Scripting Contract|API-Reference-00-Scripting-Contract]]
 - [[Serialization|API-Reference-02-Serialization]]
 - [[Serialization|API-Reference-16-Serialization]]

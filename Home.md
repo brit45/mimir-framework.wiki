@@ -118,6 +118,8 @@ cmake --build build --parallel 2
 - [Sérialisation](API-Reference-02-Serialization)
 - [Variables d'environnement](API-Reference-22-Environment-Variables)
 - [Bridge JavaScript](API-Reference-21-JavaScript-API)
+- [Bridge Rust](API-Reference-23-Rust-API)
+- [Helpers IDE centralisés](../ide/README.md)
 - [Correspondance Lua vers C++](API-Reference-20-Lua-API-Cpp-Mapping)
 
 ## Runtimes et matériel
