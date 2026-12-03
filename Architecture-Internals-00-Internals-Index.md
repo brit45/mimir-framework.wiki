@@ -5,12 +5,16 @@ exécution des layers, autograd, mémoire, sérialisation, registre et runtimes.
 Elle est destinée aux développeurs qui doivent vérifier ou modifier le
 comportement du moteur.
 
+Pour lire les signatures et les relations entre classes, consultez
+[Doctypes C/C++ : prototypes et contrats du moteur](Doctypes-00-INDEX).
+
 ## Moteur
 
 - [Vue d'ensemble](Architecture-Internals-01-Engine-Overview)
 - [Classe `Model`](Architecture-Internals-10-Model-Class)
 - [Stockage des tenseurs](Architecture-Internals-12-Tensor-Storage)
 - [Layers et opérations](Architecture-Internals-14-Layers-And-Ops)
+- [Formules des 97 types et audit des runtimes](Architecture-Internals-23-Layer-Formula-Audit)
 - [Autograd et gradients](Architecture-Internals-13-Autograd-Gradients)
 - [Planification](Architecture-Internals-22-Planning)
 
