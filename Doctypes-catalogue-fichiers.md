@@ -4,7 +4,7 @@
 
 [Catalogue](Doctypes-catalogue-index) · [Index alphabétique](Doctypes-catalogue-classes) · [Guide des prototypes](Doctypes-00-INDEX)
 
-Les **284 fichiers** ci-dessous contiennent les **697 définitions** du catalogue.
+Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogue.
 
 ## `Tests/`
 
@@ -220,7 +220,7 @@ Les **284 fichiers** ci-dessous contiennent les **697 définitions** du catalogu
 - [src/runtimes/cuda/CudaRuntime.hpp](Doctypes-catalogue-src__runtimes__cuda__CudaRuntime.hpp) — 1 définition(s).
 - [src/runtimes/fpga/FpgaIo.cpp](Doctypes-catalogue-src__runtimes__fpga__FpgaIo.cpp) — 1 définition(s).
 - [src/runtimes/fpga/FpgaIo.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaIo.hpp) — 1 définition(s).
-- [src/runtimes/fpga/FpgaProtocol.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaProtocol.hpp) — 1 définition(s).
+- [src/runtimes/fpga/FpgaProtocol.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaProtocol.hpp) — 2 définition(s).
 - [src/runtimes/fpga/FpgaRuntime.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaRuntime.hpp) — 2 définition(s).
 - [src/runtimes/fpga/FpgaSession.cpp](Doctypes-catalogue-src__runtimes__fpga__FpgaSession.cpp) — 1 définition(s).
 - [src/runtimes/fpga/FpgaValidationRunner.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaValidationRunner.hpp) — 4 définition(s).
