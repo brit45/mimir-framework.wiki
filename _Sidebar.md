@@ -43,6 +43,7 @@
 ### API Reference
 - [[API Overview|API-Reference-00-API-Overview]]
 - [[Architectures|API-Reference-11-Architectures]]
+- [[Bridge Parity|API-Reference-27-Bridge-Parity]]
 - [[CSharp API|API-Reference-24-CSharp-API]]
 - [[Dataset|API-Reference-13-Dataset]]
 - [[Environment Variables|API-Reference-22-Environment-Variables]]

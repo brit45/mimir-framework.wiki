@@ -116,6 +116,7 @@ cmake --build build --parallel 2
 - [Variables globales et alias](API-Reference-19-Globals)
 - [`Mimir.Model`](API-Reference-10-Model)
 - [Adaptateurs LoRA et DoRA](API-Reference-26-LoRA-DoRA)
+- [Parité des bridges et stubs IDE](API-Reference-27-Bridge-Parity)
 - [`Mimir.Architectures`](API-Reference-11-Architectures)
 - [`Mimir.Layers`](API-Reference-18-Layers-Module)
 - [Catalogue des types de layers](API-Reference-01-Layers)
