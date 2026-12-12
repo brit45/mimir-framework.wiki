@@ -55,7 +55,7 @@ cmake --build build --parallel 2
 - [État réel du projet et matrice de maturité](PROJECT-STATUS)
 - [Philosophie du framework](Framework-Philosophy)
 - [Guide de style de la documentation](STYLE)
-- [Notes de version](../CHANGELOG.md)
+- [Notes de version](https://github.com/brit45/mimir-framework/blob/develop/CHANGELOG.md)
 - [Guide de contribution](Contributing-01-Contributing)
 
 ## Bien démarrer
@@ -64,6 +64,7 @@ cmake --build build --parallel 2
 - [Première exécution](Getting-Started-01-Quick-Start)
 - [Installation et compilation](Getting-Started-02-Installation)
 - [Bibliothèque C++ et intégration CMake](Getting-Started-07-Library)
+- [Bare metal : matériel, consoles et pilotes statiques](Getting-Started-08-Baremetal)
 - [Interface en ligne de commande](Getting-Started-03-CLI)
 - [Organisation du projet](Getting-Started-04-Repo-Layout)
 - [Valider l'installation](Getting-Started-05-Smoketest)
@@ -84,7 +85,7 @@ cmake --build build --parallel 2
 
 - [Concepts essentiels](User-Guide-01-Core-Concepts)
 - [Données et datasets](User-Guide-03-Data)
-- [Atelier d’annotation de datasets](../annotator/README.md)
+- [Atelier d’annotation de datasets](https://github.com/brit45/mimir-framework/blob/develop/annotator/README.md)
 - [Entraînement](User-Guide-04-Training)
 - [Inférence](User-Guide-05-Inference)
 - [Scripting Lua](User-Guide-06-Lua-Scripting)
@@ -133,12 +134,12 @@ cmake --build build --parallel 2
 - [Bridge JavaScript](API-Reference-21-JavaScript-API)
 - [Bridge Rust](API-Reference-23-Rust-API)
 - [Bridge C#](API-Reference-24-CSharp-API)
-- [Helpers IDE centralisés](../ide/README.md)
+- [Helpers IDE centralisés](https://github.com/brit45/mimir-framework/blob/develop/ide/README.md)
 - [Correspondance Lua vers C++](API-Reference-20-Lua-API-Cpp-Mapping)
 
 ## Runtimes et matériel
 
-- [Compilation native, BIOS/UEFI, ARM64 et RISC-V](../firmware/README.md)
+- [Compilation native, BIOS/UEFI, ARM64 et RISC-V](https://github.com/brit45/mimir-framework/blob/develop/firmware/README.md)
 - [Backends matériels](Architecture-Internals-03-Hardware-Backends)
 - [Runtimes GPU](Architecture-Internals-21-GPU-Runtimes)
 - [Accélération GPU](Advanced-05-GPU-Acceleration)
@@ -244,7 +245,7 @@ Les sources de vérité sont le
 [registre des architectures](https://github.com/brit45/mimir-framework/blob/develop/src/Models/Registry/ModelArchitectures.cpp),
 les [bindings Lua](https://github.com/brit45/mimir-framework/blob/develop/src/scriptings/Lua/luaScripting/LuaScripting.cpp), la
 [classe Model](https://github.com/brit45/mimir-framework/blob/develop/src/Model.cpp) et les implémentations de
-[runtimes](https://github.com/brit45/mimir-framework/blob/develop/src/runtimes).
+[runtimes](https://github.com/brit45/mimir-framework/tree/develop/src/runtimes).
 
 ## Étapes suivantes
 

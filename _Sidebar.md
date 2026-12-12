@@ -7,6 +7,7 @@
 - [[STYLE|STYLE]]
 
 ### Getting Started
+- [[Baremetal|Getting-Started-08-Baremetal]]
 - [[CLI|Getting-Started-03-CLI]]
 - [[GET STARTED|Getting-Started-00-GET-STARTED]]
 - [[Installation|Getting-Started-02-Installation]]
