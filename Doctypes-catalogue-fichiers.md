@@ -4,13 +4,17 @@
 
 [Catalogue](Doctypes-catalogue-index) · [Index alphabétique](Doctypes-catalogue-classes) · [Guide des prototypes](Doctypes-00-INDEX)
 
-Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogue.
+Les **321 fichiers** ci-dessous contiennent les **766 définitions** du catalogue.
 
 ## `Tests/`
 
+- [Tests/bench_lumen_conditioning.cpp](Doctypes-catalogue-Tests__bench_lumen_conditioning.cpp) — 2 définition(s).
+- [Tests/bench_memory_traffic.cpp](Doctypes-catalogue-Tests__bench_memory_traffic.cpp) — 1 définition(s).
 - [Tests/checkpoint_test_fixture.hpp](Doctypes-catalogue-Tests__checkpoint_test_fixture.hpp) — 1 définition(s).
+- [Tests/diffusion_reference_values.hpp](Doctypes-catalogue-Tests__diffusion_reference_values.hpp) — 1 définition(s).
 - [Tests/library_consumer/main.cpp](Doctypes-catalogue-Tests__library_consumer__main.cpp) — 2 définition(s).
 - [Tests/optimizer_opencl_reference.cpp](Doctypes-catalogue-Tests__optimizer_opencl_reference.cpp) — 1 définition(s).
+- [Tests/test_adapter_targets.cpp](Doctypes-catalogue-Tests__test_adapter_targets.cpp) — 1 définition(s).
 - [Tests/test_annotation_conventions_overlay.cpp](Doctypes-catalogue-Tests__test_annotation_conventions_overlay.cpp) — 1 définition(s).
 - [Tests/test_annotation_feature_bounds.cpp](Doctypes-catalogue-Tests__test_annotation_feature_bounds.cpp) — 1 définition(s).
 - [Tests/test_architecture_mpk_export.cpp](Doctypes-catalogue-Tests__test_architecture_mpk_export.cpp) — 1 définition(s).
@@ -18,6 +22,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [Tests/test_attention_backward.cpp](Doctypes-catalogue-Tests__test_attention_backward.cpp) — 1 définition(s).
 - [Tests/test_attention_calibration.cpp](Doctypes-catalogue-Tests__test_attention_calibration.cpp) — 1 définition(s).
 - [Tests/test_attention_layers.cpp](Doctypes-catalogue-Tests__test_attention_layers.cpp) — 1 définition(s).
+- [Tests/test_backward_staging.cpp](Doctypes-catalogue-Tests__test_backward_staging.cpp) — 1 définition(s).
 - [Tests/test_bridge_api.cpp](Doctypes-catalogue-Tests__test_bridge_api.cpp) — 2 définition(s).
 - [Tests/test_causal_corpus_coverage.cpp](Doctypes-catalogue-Tests__test_causal_corpus_coverage.cpp) — 1 définition(s).
 - [Tests/test_causal_dataset_stream.cpp](Doctypes-catalogue-Tests__test_causal_dataset_stream.cpp) — 1 définition(s).
@@ -26,17 +31,21 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [Tests/test_causal_viz.cpp](Doctypes-catalogue-Tests__test_causal_viz.cpp) — 1 définition(s).
 - [Tests/test_checkpoint_load_transaction.cpp](Doctypes-catalogue-Tests__test_checkpoint_load_transaction.cpp) — 2 définition(s).
 - [Tests/test_cpu_isa_calibration.cpp](Doctypes-catalogue-Tests__test_cpu_isa_calibration.cpp) — 1 définition(s).
+- [Tests/test_csharp_bridge.cpp](Doctypes-catalogue-Tests__test_csharp_bridge.cpp) — 1 définition(s).
 - [Tests/test_dataset_annotations.cpp](Doctypes-catalogue-Tests__test_dataset_annotations.cpp) — 1 définition(s).
 - [Tests/test_dataset_index.cpp](Doctypes-catalogue-Tests__test_dataset_index.cpp) — 1 définition(s).
 - [Tests/test_dataset_prefetch.cpp](Doctypes-catalogue-Tests__test_dataset_prefetch.cpp) — 1 définition(s).
 - [Tests/test_dataset_rgb.cpp](Doctypes-catalogue-Tests__test_dataset_rgb.cpp) — 5 définition(s).
 - [Tests/test_dataset_symlinks.cpp](Doctypes-catalogue-Tests__test_dataset_symlinks.cpp) — 1 définition(s).
+- [Tests/test_exact_parameter_cache.cpp](Doctypes-catalogue-Tests__test_exact_parameter_cache.cpp) — 1 définition(s).
 - [Tests/test_execution_calibration.cpp](Doctypes-catalogue-Tests__test_execution_calibration.cpp) — 1 définition(s).
 - [Tests/test_execution_plan.cpp](Doctypes-catalogue-Tests__test_execution_plan.cpp) — 1 définition(s).
 - [Tests/test_execution_policy.cpp](Doctypes-catalogue-Tests__test_execution_policy.cpp) — 1 définition(s).
 - [Tests/test_external_safetensors_auto.cpp](Doctypes-catalogue-Tests__test_external_safetensors_auto.cpp) — 1 définition(s).
 - [Tests/test_fusion_calibration.cpp](Doctypes-catalogue-Tests__test_fusion_calibration.cpp) — 1 définition(s).
 - [Tests/test_gpu_pointwise_fusion.cpp](Doctypes-catalogue-Tests__test_gpu_pointwise_fusion.cpp) — 1 définition(s).
+- [Tests/test_htop_layout.cpp](Doctypes-catalogue-Tests__test_htop_layout.cpp) — 1 définition(s).
+- [Tests/test_htop_metrics_input.cpp](Doctypes-catalogue-Tests__test_htop_metrics_input.cpp) — 3 définition(s).
 - [Tests/test_htop_model_graph.cpp](Doctypes-catalogue-Tests__test_htop_model_graph.cpp) — 2 définition(s).
 - [Tests/test_hybrid_cpu_acceleration.cpp](Doctypes-catalogue-Tests__test_hybrid_cpu_acceleration.cpp) — 1 définition(s).
 - [Tests/test_latent_space_control.cpp](Doctypes-catalogue-Tests__test_latent_space_control.cpp) — 1 définition(s).
@@ -44,21 +53,29 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [Tests/test_latent_space_generic.cpp](Doctypes-catalogue-Tests__test_latent_space_generic.cpp) — 1 définition(s).
 - [Tests/test_layer_spatial_bridge.cpp](Doctypes-catalogue-Tests__test_layer_spatial_bridge.cpp) — 1 définition(s).
 - [Tests/test_live_model_config.cpp](Doctypes-catalogue-Tests__test_live_model_config.cpp) — 1 définition(s).
+- [Tests/test_low_rank_adapters.cpp](Doctypes-catalogue-Tests__test_low_rank_adapters.cpp) — 1 définition(s).
+- [Tests/test_lua_lumen_viz.cpp](Doctypes-catalogue-Tests__test_lua_lumen_viz.cpp) — 2 définition(s).
 - [Tests/test_lua_vae_text_viz.cpp](Doctypes-catalogue-Tests__test_lua_vae_text_viz.cpp) — 1 définition(s).
+- [Tests/test_lumen_backend_parity.cpp](Doctypes-catalogue-Tests__test_lumen_backend_parity.cpp) — 1 définition(s).
+- [Tests/test_lumen_denoiser_learning.cpp](Doctypes-catalogue-Tests__test_lumen_denoiser_learning.cpp) — 1 définition(s).
 - [Tests/test_lumen_diffusion_structure.cpp](Doctypes-catalogue-Tests__test_lumen_diffusion_structure.cpp) — 1 définition(s).
 - [Tests/test_lumen_vae_text_tokenization.cpp](Doctypes-catalogue-Tests__test_lumen_vae_text_tokenization.cpp) — 2 définition(s).
+- [Tests/test_memory_traffic.cpp](Doctypes-catalogue-Tests__test_memory_traffic.cpp) — 2 définition(s).
 - [Tests/test_metrics_batch.cpp](Doctypes-catalogue-Tests__test_metrics_batch.cpp) — 1 définition(s).
 - [Tests/test_model_causal_sequence.cpp](Doctypes-catalogue-Tests__test_model_causal_sequence.cpp) — 1 définition(s).
 - [Tests/test_model_latent_correlations.cpp](Doctypes-catalogue-Tests__test_model_latent_correlations.cpp) — 1 définition(s).
 - [Tests/test_model_metrics_table.cpp](Doctypes-catalogue-Tests__test_model_metrics_table.cpp) — 2 définition(s).
+- [Tests/test_native_bridge_session.cpp](Doctypes-catalogue-Tests__test_native_bridge_session.cpp) — 1 définition(s).
 - [Tests/test_optimizer_portable_simd.cpp](Doctypes-catalogue-Tests__test_optimizer_portable_simd.cpp) — 2 définition(s).
 - [Tests/test_optimizer_runtime.cpp](Doctypes-catalogue-Tests__test_optimizer_runtime.cpp) — 2 définition(s).
 - [Tests/test_optimizer_selection.cpp](Doctypes-catalogue-Tests__test_optimizer_selection.cpp) — 2 définition(s).
 - [Tests/test_optimizers_extended.cpp](Doctypes-catalogue-Tests__test_optimizers_extended.cpp) — 1 définition(s).
 - [Tests/test_planner_equivalence.cpp](Doctypes-catalogue-Tests__test_planner_equivalence.cpp) — 1 définition(s).
+- [Tests/test_planner_execution_usage.cpp](Doctypes-catalogue-Tests__test_planner_execution_usage.cpp) — 2 définition(s).
 - [Tests/test_portable_native_ops.cpp](Doctypes-catalogue-Tests__test_portable_native_ops.cpp) — 1 définition(s).
 - [Tests/test_portable_shared_staging.cpp](Doctypes-catalogue-Tests__test_portable_shared_staging.cpp) — 1 définition(s).
 - [Tests/test_portable_work_budget.cpp](Doctypes-catalogue-Tests__test_portable_work_budget.cpp) — 1 définition(s).
+- [Tests/test_producer_fusion.cpp](Doctypes-catalogue-Tests__test_producer_fusion.cpp) — 2 définition(s).
 - [Tests/test_reconstruction_runtime.cpp](Doctypes-catalogue-Tests__test_reconstruction_runtime.cpp) — 1 définition(s).
 - [Tests/test_route_refresh.cpp](Doctypes-catalogue-Tests__test_route_refresh.cpp) — 1 définition(s).
 - [Tests/test_runtime_autograd_dispatch.cpp](Doctypes-catalogue-Tests__test_runtime_autograd_dispatch.cpp) — 2 définition(s).
@@ -84,6 +101,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [Tests/test_vae_noise_warmup.cpp](Doctypes-catalogue-Tests__test_vae_noise_warmup.cpp) — 1 définition(s).
 - [Tests/test_vae_text_learning.cpp](Doctypes-catalogue-Tests__test_vae_text_learning.cpp) — 2 définition(s).
 - [Tests/test_viz_events.cpp](Doctypes-catalogue-Tests__test_viz_events.cpp) — 3 définition(s).
+- [Tests/test_viz_execution_parity.cpp](Doctypes-catalogue-Tests__test_viz_execution_parity.cpp) — 1 définition(s).
 - [Tests/test_vulkan_shader_paths.cpp](Doctypes-catalogue-Tests__test_vulkan_shader_paths.cpp) — 1 définition(s).
 ## `scripts/`
 
@@ -91,6 +109,8 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [scripts/benchmarks/colab_real_model.cpp](Doctypes-catalogue-scripts__benchmarks__colab_real_model.cpp) — 1 définition(s).
 ## `src/`
 
+- [src/Adapters/AdapterIO.cpp](Doctypes-catalogue-src__Adapters__AdapterIO.cpp) — 2 définition(s).
+- [src/Adapters/LowRankAdapter.hpp](Doctypes-catalogue-src__Adapters__LowRankAdapter.hpp) — 1 définition(s).
 - [src/AdvancedRAMManager.hpp](Doctypes-catalogue-src__AdvancedRAMManager.hpp) — 6 définition(s).
 - [src/AsyncMonitor.hpp](Doctypes-catalogue-src__AsyncMonitor.hpp) — 11 définition(s).
 - [src/Autograd.hpp](Doctypes-catalogue-src__Autograd.hpp) — 3 définition(s).
@@ -103,17 +123,18 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/Encoder.hpp](Doctypes-catalogue-src__Encoder.hpp) — 1 définition(s).
 - [src/GradientDiagnostics.hpp](Doctypes-catalogue-src__GradientDiagnostics.hpp) — 2 définition(s).
 - [src/Helpers.hpp](Doctypes-catalogue-src__Helpers.hpp) — 8 définition(s).
-- [src/HtopDisplay.hpp](Doctypes-catalogue-src__HtopDisplay.hpp) — 5 définition(s).
+- [src/HtopDisplay.hpp](Doctypes-catalogue-src__HtopDisplay.hpp) — 6 définition(s).
 - [src/Layers.hpp](Doctypes-catalogue-src__Layers.hpp) — 1 définition(s).
 - [src/LiveModelConfig.hpp](Doctypes-catalogue-src__LiveModelConfig.hpp) — 4 définition(s).
 - [src/MemoryGuard.hpp](Doctypes-catalogue-src__MemoryGuard.hpp) — 1 définition(s).
 - [src/MetricsHistory.hpp](Doctypes-catalogue-src__MetricsHistory.hpp) — 1 définition(s).
-- [src/Model.cpp](Doctypes-catalogue-src__Model.cpp) — 10 définition(s).
+- [src/Model.cpp](Doctypes-catalogue-src__Model.cpp) — 12 définition(s).
 - [src/Model.hpp](Doctypes-catalogue-src__Model.hpp) — 11 définition(s).
+- [src/ModelAdapters.cpp](Doctypes-catalogue-src__ModelAdapters.cpp) — 2 définition(s).
 - [src/Models/Diffusion/CondDiffusionModel.hpp](Doctypes-catalogue-src__Models__Diffusion__CondDiffusionModel.hpp) — 2 définition(s).
 - [src/Models/Diffusion/DiffusionModel.hpp](Doctypes-catalogue-src__Models__Diffusion__DiffusionModel.hpp) — 2 définition(s).
 - [src/Models/Diffusion/HFSDXLTransformerBlockModel.hpp](Doctypes-catalogue-src__Models__Diffusion__HFSDXLTransformerBlockModel.hpp) — 2 définition(s).
-- [src/Models/Diffusion/LumenLatentDiffusionModel.cpp](Doctypes-catalogue-src__Models__Diffusion__LumenLatentDiffusionModel.cpp) — 4 définition(s).
+- [src/Models/Diffusion/LumenLatentDiffusionModel.cpp](Doctypes-catalogue-src__Models__Diffusion__LumenLatentDiffusionModel.cpp) — 5 définition(s).
 - [src/Models/Diffusion/LumenLatentDiffusionModel.hpp](Doctypes-catalogue-src__Models__Diffusion__LumenLatentDiffusionModel.hpp) — 7 définition(s).
 - [src/Models/Diffusion/SD35Model.hpp](Doctypes-catalogue-src__Models__Diffusion__SD35Model.hpp) — 2 définition(s).
 - [src/Models/External/ExternalSafeTensorsModel.cpp](Doctypes-catalogue-src__Models__External__ExternalSafeTensorsModel.cpp) — 1 définition(s).
@@ -155,11 +176,14 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/Planning/ExecutionCalibration.hpp](Doctypes-catalogue-src__Planning__ExecutionCalibration.hpp) — 3 définition(s).
 - [src/Planning/ExecutionPolicy.hpp](Doctypes-catalogue-src__Planning__ExecutionPolicy.hpp) — 4 définition(s).
 - [src/Planning/FusionCalibration.cpp](Doctypes-catalogue-src__Planning__FusionCalibration.cpp) — 1 définition(s).
-- [src/Planning/FusionCalibration.hpp](Doctypes-catalogue-src__Planning__FusionCalibration.hpp) — 4 définition(s).
+- [src/Planning/FusionCalibration.hpp](Doctypes-catalogue-src__Planning__FusionCalibration.hpp) — 5 définition(s).
+- [src/Planning/LegacyBranchSnapshots.hpp](Doctypes-catalogue-src__Planning__LegacyBranchSnapshots.hpp) — 1 définition(s).
 - [src/Planning/Planner.hpp](Doctypes-catalogue-src__Planning__Planner.hpp) — 16 définition(s).
 - [src/Planning/RuntimeRoute.hpp](Doctypes-catalogue-src__Planning__RuntimeRoute.hpp) — 1 définition(s).
 - [src/PromptParsing.hpp](Doctypes-catalogue-src__PromptParsing.hpp) — 4 définition(s).
 - [src/RngContext.hpp](Doctypes-catalogue-src__RngContext.hpp) — 1 définition(s).
+- [src/Sampling/Diffusion.hpp](Doctypes-catalogue-src__Sampling__Diffusion.hpp) — 3 définition(s).
+- [src/Sampling/Registry.hpp](Doctypes-catalogue-src__Sampling__Registry.hpp) — 2 définition(s).
 - [src/Serialization/CheckpointFileIO.hpp](Doctypes-catalogue-src__Serialization__CheckpointFileIO.hpp) — 1 définition(s).
 - [src/Serialization/CheckpointHashTree.hpp](Doctypes-catalogue-src__Serialization__CheckpointHashTree.hpp) — 3 définition(s).
 - [src/Serialization/CheckpointLoadTransaction.hpp](Doctypes-catalogue-src__Serialization__CheckpointLoadTransaction.hpp) — 2 définition(s).
@@ -189,15 +213,19 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/Visualizer.hpp](Doctypes-catalogue-src__Visualizer.hpp) — 17 définition(s).
 - [src/VizTextPayload.hpp](Doctypes-catalogue-src__VizTextPayload.hpp) — 1 définition(s).
 - [src/VizWindow.hpp](Doctypes-catalogue-src__VizWindow.hpp) — 1 définition(s).
-- [src/main.cpp](Doctypes-catalogue-src__main.cpp) — 3 définition(s).
+- [src/main.cpp](Doctypes-catalogue-src__main.cpp) — 4 définition(s).
 - [src/runtimes/AbstractRuntime.hpp](Doctypes-catalogue-src__runtimes__AbstractRuntime.hpp) — 5 définition(s).
+- [src/runtimes/BackwardStagePool.hpp](Doctypes-catalogue-src__runtimes__BackwardStagePool.hpp) — 5 définition(s).
 - [src/runtimes/CausalSequenceGeometry.hpp](Doctypes-catalogue-src__runtimes__CausalSequenceGeometry.hpp) — 1 définition(s).
 - [src/runtimes/ConvolutionND.hpp](Doctypes-catalogue-src__runtimes__ConvolutionND.hpp) — 1 définition(s).
 - [src/runtimes/DistributedRuntime.hpp](Doctypes-catalogue-src__runtimes__DistributedRuntime.hpp) — 1 définition(s).
+- [src/runtimes/ExactParameterCache.hpp](Doctypes-catalogue-src__runtimes__ExactParameterCache.hpp) — 3 définition(s).
 - [src/runtimes/GpuPointwiseFusion.hpp](Doctypes-catalogue-src__runtimes__GpuPointwiseFusion.hpp) — 1 définition(s).
 - [src/runtimes/HybridAttentionGeometry.hpp](Doctypes-catalogue-src__runtimes__HybridAttentionGeometry.hpp) — 1 définition(s).
 - [src/runtimes/LayerOps.hpp](Doctypes-catalogue-src__runtimes__LayerOps.hpp) — 1 définition(s).
+- [src/runtimes/ParameterTransferStatistics.hpp](Doctypes-catalogue-src__runtimes__ParameterTransferStatistics.hpp) — 1 définition(s).
 - [src/runtimes/PrimerGeometry.hpp](Doctypes-catalogue-src__runtimes__PrimerGeometry.hpp) — 2 définition(s).
+- [src/runtimes/ProducerFusion.hpp](Doctypes-catalogue-src__runtimes__ProducerFusion.hpp) — 1 définition(s).
 - [src/runtimes/RuntimeRouter.hpp](Doctypes-catalogue-src__runtimes__RuntimeRouter.hpp) — 1 définition(s).
 - [src/runtimes/RuntimeTensorHandle.hpp](Doctypes-catalogue-src__runtimes__RuntimeTensorHandle.hpp) — 2 définition(s).
 - [src/runtimes/cpu/ConvolutionNDKernels.hpp](Doctypes-catalogue-src__runtimes__cpu__ConvolutionNDKernels.hpp) — 2 définition(s).
@@ -206,6 +234,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/runtimes/cpu/CpuRuntime.hpp](Doctypes-catalogue-src__runtimes__cpu__CpuRuntime.hpp) — 1 définition(s).
 - [src/runtimes/cpu/DynamicTensorAllocator.hpp](Doctypes-catalogue-src__runtimes__cpu__DynamicTensorAllocator.hpp) — 3 définition(s).
 - [src/runtimes/cpu/HardwareOpt.hpp](Doctypes-catalogue-src__runtimes__cpu__HardwareOpt.hpp) — 4 définition(s).
+- [src/runtimes/cpu/OutputEpilogue.hpp](Doctypes-catalogue-src__runtimes__cpu__OutputEpilogue.hpp) — 2 définition(s).
 - [src/runtimes/cpu/ReusableScratch.hpp](Doctypes-catalogue-src__runtimes__cpu__ReusableScratch.hpp) — 5 définition(s).
 - [src/runtimes/cpu/RuntimeAllocator.hpp](Doctypes-catalogue-src__runtimes__cpu__RuntimeAllocator.hpp) — 6 définition(s).
 - [src/runtimes/cpu/RuntimeLayerDispatch.hpp](Doctypes-catalogue-src__runtimes__cpu__RuntimeLayerDispatch.hpp) — 1 définition(s).
@@ -225,7 +254,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/runtimes/fpga/FpgaSession.cpp](Doctypes-catalogue-src__runtimes__fpga__FpgaSession.cpp) — 1 définition(s).
 - [src/runtimes/fpga/FpgaValidationRunner.hpp](Doctypes-catalogue-src__runtimes__fpga__FpgaValidationRunner.hpp) — 4 définition(s).
 - [src/runtimes/losses/LossDispatch.hpp](Doctypes-catalogue-src__runtimes__losses__LossDispatch.hpp) — 1 définition(s).
-- [src/runtimes/opencl/OpenCLCompute.hpp](Doctypes-catalogue-src__runtimes__opencl__OpenCLCompute.hpp) — 3 définition(s).
+- [src/runtimes/opencl/OpenCLCompute.hpp](Doctypes-catalogue-src__runtimes__opencl__OpenCLCompute.hpp) — 4 définition(s).
 - [src/runtimes/opencl/OpenCLRuntime.cpp](Doctypes-catalogue-src__runtimes__opencl__OpenCLRuntime.cpp) — 1 définition(s).
 - [src/runtimes/opencl/OpenCLRuntime.hpp](Doctypes-catalogue-src__runtimes__opencl__OpenCLRuntime.hpp) — 1 définition(s).
 - [src/runtimes/ops_loss_and_grad.cpp](Doctypes-catalogue-src__runtimes__ops_loss_and_grad.cpp) — 1 définition(s).
@@ -247,7 +276,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/runtimes/rocm/RocmRuntime.cpp](Doctypes-catalogue-src__runtimes__rocm__RocmRuntime.cpp) — 3 définition(s).
 - [src/runtimes/rocm/RocmRuntime.hpp](Doctypes-catalogue-src__runtimes__rocm__RocmRuntime.hpp) — 1 définition(s).
 - [src/runtimes/tpu/TpuRuntime.hpp](Doctypes-catalogue-src__runtimes__tpu__TpuRuntime.hpp) — 2 définition(s).
-- [src/runtimes/vulkan/VulkanCompute.hpp](Doctypes-catalogue-src__runtimes__vulkan__VulkanCompute.hpp) — 10 définition(s).
+- [src/runtimes/vulkan/VulkanCompute.hpp](Doctypes-catalogue-src__runtimes__vulkan__VulkanCompute.hpp) — 11 définition(s).
 - [src/runtimes/vulkan/VulkanRuntime.cpp](Doctypes-catalogue-src__runtimes__vulkan__VulkanRuntime.cpp) — 1 définition(s).
 - [src/runtimes/vulkan/VulkanRuntime.hpp](Doctypes-catalogue-src__runtimes__vulkan__VulkanRuntime.hpp) — 1 définition(s).
 - [src/scriptings/CSharp/csharpScripting/CSharpScripting.hpp](Doctypes-catalogue-src__scriptings__CSharp__csharpScripting__CSharpScripting.hpp) — 2 définition(s).
@@ -258,8 +287,12 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/scriptings/Lua/luaScripting/LuaScriptingModelAndRegistry.cpp](Doctypes-catalogue-src__scriptings__Lua__luaScripting__LuaScriptingModelAndRegistry.cpp) — 10 définition(s).
 - [src/scriptings/Lua/luaScripting/LuaScriptingRuntimeAndViz.cpp](Doctypes-catalogue-src__scriptings__Lua__luaScripting__LuaScriptingRuntimeAndViz.cpp) — 1 définition(s).
 - [src/scriptings/ModelVizProjection.hpp](Doctypes-catalogue-src__scriptings__ModelVizProjection.hpp) — 1 définition(s).
-- [src/scriptings/NativeBridge.cpp](Doctypes-catalogue-src__scriptings__NativeBridge.cpp) — 5 définition(s).
+- [src/scriptings/NativeBridge.cpp](Doctypes-catalogue-src__scriptings__NativeBridge.cpp) — 2 définition(s).
 - [src/scriptings/NativeBridge.hpp](Doctypes-catalogue-src__scriptings__NativeBridge.hpp) — 1 définition(s).
+- [src/scriptings/NativeBridgeSession.cpp](Doctypes-catalogue-src__scriptings__NativeBridgeSession.cpp) — 4 définition(s).
+- [src/scriptings/NativeBridgeSession.hpp](Doctypes-catalogue-src__scriptings__NativeBridgeSession.hpp) — 1 définition(s).
+- [src/scriptings/REST/RestScripting.cpp](Doctypes-catalogue-src__scriptings__REST__RestScripting.cpp) — 4 définition(s).
+- [src/scriptings/REST/RestScripting.hpp](Doctypes-catalogue-src__scriptings__REST__RestScripting.hpp) — 2 définition(s).
 - [src/scriptings/Rust/rustScripting/RustScripting.hpp](Doctypes-catalogue-src__scriptings__Rust__rustScripting__RustScripting.hpp) — 2 définition(s).
 - [src/scriptings/ScriptingContext.hpp](Doctypes-catalogue-src__scriptings__ScriptingContext.hpp) — 1 définition(s).
 - [src/scriptings/ScriptingRuntime.hpp](Doctypes-catalogue-src__scriptings__ScriptingRuntime.hpp) — 1 définition(s).
@@ -267,7 +300,10 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/training/BBoxSupervision.hpp](Doctypes-catalogue-src__training__BBoxSupervision.hpp) — 1 définition(s).
 - [src/training/SpatialRelation.hpp](Doctypes-catalogue-src__training__SpatialRelation.hpp) — 1 définition(s).
 - [src/training/VaeValidationFeedback.hpp](Doctypes-catalogue-src__training__VaeValidationFeedback.hpp) — 4 définition(s).
+- [src/viz/BrandAssets.hpp](Doctypes-catalogue-src__viz__BrandAssets.hpp) — 1 définition(s).
 - [src/viz/CommandCardLayout.hpp](Doctypes-catalogue-src__viz__CommandCardLayout.hpp) — 3 définition(s).
+- [src/viz/ComponentUsage.hpp](Doctypes-catalogue-src__viz__ComponentUsage.hpp) — 1 définition(s).
+- [src/viz/ComponentUsageTree.hpp](Doctypes-catalogue-src__viz__ComponentUsageTree.hpp) — 1 définition(s).
 - [src/viz/FeatureProbe.hpp](Doctypes-catalogue-src__viz__FeatureProbe.hpp) — 1 définition(s).
 - [src/viz/Heatspots.hpp](Doctypes-catalogue-src__viz__Heatspots.hpp) — 2 définition(s).
 - [src/viz/Host.hpp](Doctypes-catalogue-src__viz__Host.hpp) — 4 définition(s).
@@ -290,6 +326,7 @@ Les **284 fichiers** ci-dessous contiennent les **698 définitions** du catalogu
 - [src/viz/TensorSelection.hpp](Doctypes-catalogue-src__viz__TensorSelection.hpp) — 1 définition(s).
 - [src/viz/TerminalModelGraph.hpp](Doctypes-catalogue-src__viz__TerminalModelGraph.hpp) — 2 définition(s).
 - [src/viz/TrainingCapture.hpp](Doctypes-catalogue-src__viz__TrainingCapture.hpp) — 1 définition(s).
+- [src/viz/ValidationFeedback.hpp](Doctypes-catalogue-src__viz__ValidationFeedback.hpp) — 1 définition(s).
 - [src/viz/WebHost.cpp](Doctypes-catalogue-src__viz__WebHost.cpp) — 1 définition(s).
 - [src/viz/WorkbenchLayout.hpp](Doctypes-catalogue-src__viz__WorkbenchLayout.hpp) — 1 définition(s).
 - [src/viz/backends/QtDesktop.cpp](Doctypes-catalogue-src__viz__backends__QtDesktop.cpp) — 2 définition(s).

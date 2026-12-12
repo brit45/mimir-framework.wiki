@@ -116,6 +116,7 @@ cmake --build build --parallel 2
 - [Variables globales et alias](API-Reference-19-Globals)
 - [`Mimir.Model`](API-Reference-10-Model)
 - [Adaptateurs LoRA et DoRA](API-Reference-26-LoRA-DoRA)
+- [Samplers et schedulers de diffusion](API-Reference-25-Diffusion-Sampling)
 - [Parité des bridges et stubs IDE](API-Reference-27-Bridge-Parity)
 - [`Mimir.Architectures`](API-Reference-11-Architectures)
 - [`Mimir.Layers`](API-Reference-18-Layers-Module)
@@ -137,6 +138,7 @@ cmake --build build --parallel 2
 
 ## Runtimes et matériel
 
+- [Compilation native, BIOS/UEFI, ARM64 et RISC-V](../firmware/README.md)
 - [Backends matériels](Architecture-Internals-03-Hardware-Backends)
 - [Runtimes GPU](Architecture-Internals-21-GPU-Runtimes)
 - [Accélération GPU](Advanced-05-GPU-Acceleration)
