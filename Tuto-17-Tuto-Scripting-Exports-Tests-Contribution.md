@@ -131,9 +131,11 @@ d’entrée natifs communs. Les noms globaux attendus viennent de
 
 Le [contrat entre langages](Devs-05-Scripting-System-Contract) et
 la [référence JavaScript](API-Reference-21-JavaScript-API) précisent les
-limites. Le bridge REST natif n'est pas une API disponible à activer en supposant
-qu'un serveur sera créé. Le serveur Web de Viz est un autre service, local et
-destiné à l'affichage.
+limites. Avec une compilation incluant `ENABLE_SCRIPTING_REST=ON`, le bridge
+REST natif se lance explicitement avec `--rest <port>` et utilise une
+authentification Bearer locale. Le serveur Web de Viz est un service distinct
+destiné à l'affichage. Consultez [l'atelier des bridges](Tuto-23-Tuto-Etendre-Ajouter-Bridge)
+pour ajouter un callback ou un frontend et tester sa parité avec Lua.
 
 ## 6. Préparer une contribution vérifiable
 
