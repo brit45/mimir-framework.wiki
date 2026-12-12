@@ -51,6 +51,7 @@
 - [[JavaScript API|API-Reference-21-JavaScript-API]]
 - [[Layers|API-Reference-01-Layers]]
 - [[Layers Module|API-Reference-18-Layers-Module]]
+- [[LoRA DoRA|API-Reference-26-LoRA-DoRA]]
 - [[Lua API Cpp Mapping|API-Reference-20-Lua-API-Cpp-Mapping]]
 - [[Memory|API-Reference-14-Memory]]
 - [[Model|API-Reference-10-Model]]

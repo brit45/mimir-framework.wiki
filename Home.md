@@ -115,6 +115,7 @@ cmake --build build --parallel 2
 - [Contrat du système de scripting](API-Reference-00-Scripting-Contract)
 - [Variables globales et alias](API-Reference-19-Globals)
 - [`Mimir.Model`](API-Reference-10-Model)
+- [Adaptateurs LoRA et DoRA](API-Reference-26-LoRA-DoRA)
 - [`Mimir.Architectures`](API-Reference-11-Architectures)
 - [`Mimir.Layers`](API-Reference-18-Layers-Module)
 - [Catalogue des types de layers](API-Reference-01-Layers)
