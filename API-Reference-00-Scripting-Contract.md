@@ -18,7 +18,7 @@ Source de verite d'implementation:
 Un bridge conforme doit exposer les elements suivants, dans le meme esprit que Lua.
 Le [contrat des valeurs et les stubs IDE](API-Reference-27-Bridge-Parity) décrit les appels
 bruts, les représentations par langage et le serveur REST. Le
-[manifeste généré](../../ide/api-manifest.json) donne la liste exhaustive des
+[manifeste généré](https://github.com/brit45/mimir-framework/blob/develop/ide/api-manifest.json) donne la liste exhaustive des
 fonctions réellement enregistrées, y compris les adaptateurs LoRA/DoRA.
 
 ### Variables globales

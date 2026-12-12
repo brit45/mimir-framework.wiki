@@ -11,8 +11,8 @@ Sources : [registre et résolution](https://github.com/brit45/mimir-framework/bl
 ## Découverte sans modèle
 
 ```sh
-./bin/mimir --lua scripts/tools/inspect_architectures.lua -- --samplers --schedulers
-./bin/mimir --lua scripts/tools/inspect_architectures.lua -- --sampling --json
+./bin/mimir --lua scripts/lua/tools/inspect_architectures.lua -- --samplers --schedulers
+./bin/mimir --lua scripts/lua/tools/inspect_architectures.lua -- --sampling --json
 ```
 
 ```lua
@@ -110,7 +110,7 @@ des timesteps d'entraînement ; les grilles continues permettent plus de pas
 de génération que de timesteps d'entraînement.
 
 ```sh
-./bin/mimir --lua scripts/inferences/lumen_text2img_generate.lua -- \
+./bin/mimir --lua scripts/lua/inferences/lumen_text2img_generate.lua -- \
   --checkpoint checkpoint/lumen-causal/final --prompt "un paysage" \
   --sampler dpmpp_2m_sde --scheduler karras --steps 30 --headless
 ```
@@ -145,7 +145,7 @@ auto selected = Registry::resolve(model.modelConfig);
 auto sigmas = Diffusion::schedule(vp, selected);
 
 // VE : x = x0 + sigma*epsilon ; le callback renvoie x0.
-Denoiser denoiser = [&](const Tensor& x, double sigma) {
+Denoiser denoiser = [&](https://github.com/brit45/mimir-framework/blob/develop/docs/03-API-Reference/const%20Tensor%26%20x%2C%20double%20sigma) {
     // Adapter ici le forward du modèle à ce contrat.
     return predict_clean(x, sigma);
 };
@@ -207,12 +207,12 @@ Commandes de vérification ciblée depuis la racine du projet, après compilatio
 
 ```bash
 ctest --test-dir build --output-on-failure -R '^DiffusionTest\.Sampling$'
-./run_mimir.sh --lua scripts/tests/test_diffusion_catalog.lua
+./run_mimir.sh --lua scripts/lua/tests/test_diffusion_catalog.lua
 ```
 
 Les [tests numériques](https://github.com/brit45/mimir-framework/blob/develop/Tests/test_diffusion_sampling.cpp),
 [vecteurs de référence](https://github.com/brit45/mimir-framework/blob/develop/Tests/diffusion_reference_values.hpp) et
-[tests du catalogue Lua](https://github.com/brit45/mimir-framework/blob/develop/scripts/tests/test_diffusion_catalog.lua)
+[tests du catalogue Lua](https://github.com/brit45/mimir-framework/blob/develop/scripts/lua/tests/test_diffusion_catalog.lua)
 vérifient les équations et l'intégration. Ils ne mesurent pas la qualité
 perceptuelle d'un checkpoint ni son adéquation à un dataset réel.
 
@@ -223,5 +223,5 @@ Références : [k-diffusion](https://github.com/crowsonkb/k-diffusion/blob/maste
 [DEIS](https://arxiv.org/abs/2204.13902),
 [RES](https://arxiv.org/abs/2308.02157).
 Les notices MIT des références
-[k-diffusion](../licenses/k-diffusion-MIT.txt) et
-[UniPC](../licenses/UniPC-MIT.txt) sont conservées dans la documentation.
+[k-diffusion](https://github.com/brit45/mimir-framework/blob/develop/docs/licenses/k-diffusion-MIT.txt) et
+[UniPC](https://github.com/brit45/mimir-framework/blob/develop/docs/licenses/UniPC-MIT.txt) sont conservées dans la documentation.

@@ -372,7 +372,7 @@ Mímir affiche un message clair :
 - [MEMORY_SAFETY_FIXES.md](docs_archive-02-14-docs-MEMORY_SAFETY_FIXES) - Détails techniques des correctifs
 - [REBUILD_AND_TEST.md](docs_archive-02-14-docs-REBUILD_AND_TEST) - Instructions de compilation
 - [README.md](docs_archive-02-14-docs-README) - Documentation générale du framework
-- [scripts/validate_memory_fixes.lua](../../scripts/tests/validate_memory_fixes.lua) - Script de test complet
+- [scripts/lua/validate_memory_fixes.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/validate_memory_fixes.lua) - Script de test complet
 
 ---
 

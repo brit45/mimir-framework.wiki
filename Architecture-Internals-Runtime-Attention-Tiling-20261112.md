@@ -5,7 +5,7 @@ les longues séquences. La référence est **le moteur déjà optimisé de la
 [première campagne](Architecture-Internals-Runtime-Dimensions-20261112)**, avant cette continuation.
 Les facteurs ci-dessous mesurent ce gain supplémentaire.
 
-Les [mesures JSON](Runtime-Attention-Tiling-20261112.json) conservent les
+Les [mesures JSON](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-Attention-Tiling-20261112.json) conservent les
 médianes, étapes Model, tailles, empreintes des valeurs et sources. Les temps
 bruts et journaux sont dans `outputs/benchmarks/attention-tiling-20261112/`.
 Une autre tâche d'entraînement était active sur la machine ; les petits écarts

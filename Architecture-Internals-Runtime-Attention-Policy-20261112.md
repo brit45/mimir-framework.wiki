@@ -6,7 +6,7 @@ routeur utilisé par Model. Elle s'appuie sur le moteur déjà optimisé par
 ci-dessous sont supplémentaires. Elle accélère aussi les contrôles NaN/Inf
 sur les buffers hôte, sans changer les formules ni les APIs publiques.
 
-Le [rapport JSON](Runtime-Attention-Policy-20261112.json) conserve les dix
+Le [rapport JSON](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-Attention-Policy-20261112.json) conserve les dix
 profils, les étapes forward/backward/optimiseur, les allocations C++, les
 choix réellement publiés, les empreintes binaires et les validations. Les
 journaux et temps bruts restent dans

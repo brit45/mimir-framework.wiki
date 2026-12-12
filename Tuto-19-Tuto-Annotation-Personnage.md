@@ -1,7 +1,7 @@
 # Annoter l’espèce, la locomotion et l’anatomie d’un personnage
 
 Ce tutoriel montre comment compléter une annotation d’image dans
-[l’atelier Annotor](../../annotator/README.md). Pour l’installation et la
+[l’atelier Annotor](https://github.com/brit45/mimir-framework/blob/develop/annotator/README.md). Pour l’installation et la
 navigation de l’atelier, suivre d’abord son guide.
 
 ## Renseigner les caractéristiques

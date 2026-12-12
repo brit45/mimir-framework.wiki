@@ -1,8 +1,8 @@
 # 📚 Mímir Framework - Documentation Complète
 
 > Archive historique. Les mentions de double licence de cette page ne décrivent
-> pas la licence actuelle. Consulter la [licence actuelle](../../../../LICENSE)
-> et la [notice du projet](../../../../COPYRIGHT).
+> pas la licence actuelle. Consulter la [licence actuelle](https://github.com/brit45/mimir-framework/blob/develop/LICENSE)
+> et la [notice du projet](https://github.com/brit45/mimir-framework/blob/develop/COPYRIGHT).
 
 **Version:** 2.3.0  
 **Licence:** GPL-2.0 (Open Source) / Commercial (avec licence)  
@@ -144,7 +144,7 @@ Le framework a été complètement refactorisé avec un **nouveau système unifi
 
 ### Archives et Historique
 
-- 📦 **[Archives/](Archives/)** - Documents historiques et rapports
+- 📦 **[Archives/](https://github.com/brit45/mimir-framework/tree/develop/docs/docs_archive/2026-02-14/docs/Archives)** - Documents historiques et rapports
 - 🎯 **[Mission Complete](docs_archive-02-14-docs-Archives-MISSION_COMPLETE)** - Refonte système layers v2.1
 - 📋 **[Refonte Complete](docs_archive-02-14-docs-Archives-REFONTE_COMPLETE)** - Détails refonte
 - 🧹 **[Legacy Cleanup](docs_archive-02-14-docs-Archives-LEGACY_CLEANUP_COMPLETE)** - Nettoyage code v2.3
@@ -338,7 +338,7 @@ Mímir Framework est sous **double licence** :
 - **GPL-2.0** : Usage gratuit pour projets open source, éducation, recherche
 - **Commercial** : Licence commerciale disponible pour usage propriétaire
 
-Voir [LICENSE](../LICENSE) pour les détails complets.
+Voir [LICENSE](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/LICENSE) pour les détails complets.
 
 ---
 

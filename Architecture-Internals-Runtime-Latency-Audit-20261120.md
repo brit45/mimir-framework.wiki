@@ -20,7 +20,7 @@ forward, backward et optimiseur. Chaque cas effectue 10 étapes de chauffe,
 puis 100 étapes mesurées. Les tableaux donnent la médiane de cinq processus
 par variante ; l'ordre ancien/nouveau alterne entre répétitions. Les métriques
 à froid, p95, allocations et empreintes sont conservées dans le
-[rapport JSON](Runtime-Latency-Audit-20261120.json).
+[rapport JSON](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-Latency-Audit-20261120.json).
 
 ## Corrections retenues
 
@@ -121,10 +121,10 @@ cp build/Tests/mimir_bench_whole_model /tmp/mimir-before
 Après recompilation du candidat :
 
 ```sh
-OMP_NUM_THREADS=10 python3 scripts/tests/test_whole_model_latency.py \
+OMP_NUM_THREADS=10 python3 scripts/python/tests/test_whole_model_latency.py \
   --baseline /tmp/mimir-before --steps 100 --repeats 5 \
   --output /tmp/mimir-latency-cpu.json
-OMP_NUM_THREADS=10 python3 scripts/tests/test_whole_model_latency.py \
+OMP_NUM_THREADS=10 python3 scripts/python/tests/test_whole_model_latency.py \
   --baseline /tmp/mimir-before --steps 100 --repeats 5 --autotune 1 \
   --output /tmp/mimir-latency-tuned.json
 ```

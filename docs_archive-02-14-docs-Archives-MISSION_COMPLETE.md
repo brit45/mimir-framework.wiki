@@ -172,7 +172,7 @@ Output: 57600 valeurs (20×60×60)
 ### 3. Nouveaux Fichiers
 - ✅ `src/LayerTypes.hpp` (489 lignes) - Enum system
 - ✅ `src/LayerOps.hpp` (642 lignes) - Implementations
-- ✅ `scripts/tests/test_clean_system.lua` - Tests
+- ✅ `scripts/lua/tests/test_clean_system.lua` - Tests
 - ✅ `docs/CLEANUP_COMPLETE.md` - Documentation
 - ✅ `docs/HOWTO_ADD_LAYER.md` - Guide développeur
 - ✅ `docs/LAYERS_REFERENCE.md` - Référence complète
@@ -195,7 +195,7 @@ $ make clean && make -j4
 
 ### Exécution Tests
 ```bash
-$ ./bin/mimir --lua scripts/tests/test_clean_system.lua
+$ ./bin/mimir --lua scripts/lua/tests/test_clean_system.lua
 ...
 ✅ Tous les tests réussis!
 ✨ Ancienne structure nettoyée! Nouveau système opérationnel! ✨
@@ -303,13 +303,13 @@ $ ./bin/mimir --lua scripts/tests/test_clean_system.lua
 - [PERFORMANCE.md](docs_archive-02-14-docs-Advanced-PERFORMANCE) - Benchmarks et optimisations
 
 ### Code
-- [src/LayerTypes.hpp](../../src/LayerTypes.hpp) - Enum system (489 lignes)
-- [src/LayerOps.hpp](../../src/LayerOps.hpp) - Implementations (642 lignes)
-- [src/Layers.hpp](../../src/Layers.hpp) - Layer struct étendu
-- [src/Model.cpp](../../src/Model.cpp) - Switch/case dispatch (lignes 1793-2067)
+- [src/LayerTypes.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LayerTypes.hpp) - Enum system (489 lignes)
+- [src/LayerOps.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LayerOps.hpp) - Implementations (642 lignes)
+- [src/Layers.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Layers.hpp) - Layer struct étendu
+- [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Model.cpp) - Switch/case dispatch (lignes 1793-2067)
 
 ### Tests
-- [scripts/tests/test_clean_system.lua](../../scripts/tests/test_clean_system.lua) - Tests de validation
+- [scripts/lua/tests/test_clean_system.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_clean_system.lua) - Tests de validation
 
 ---
 

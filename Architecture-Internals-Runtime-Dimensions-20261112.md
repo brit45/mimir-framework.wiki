@@ -12,7 +12,7 @@ Le cœur est compilé en C++17/O3 portable, les sondes de layers en O2, avec
 `-ffp-contract=off` pour le dispatcher SIMD, dans les deux versions comparées.
 
 Les médianes, empreintes des valeurs, tailles et étapes isolées figurent dans
-[la synthèse JSON](Runtime-Dimensions-20261112.json). Les temps bruts, journaux
+[la synthèse JSON](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-Dimensions-20261112.json). Les temps bruts, journaux
 de validation et comparaisons initiales restent dans
 `outputs/benchmarks/layer-dimensions-20261112/`.
 

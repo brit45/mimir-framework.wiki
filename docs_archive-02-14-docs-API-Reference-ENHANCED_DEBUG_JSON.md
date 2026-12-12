@@ -348,8 +348,8 @@ bool success = dumper.save_enhanced(
 ## Références
 
 - [SAVE_LOAD.md](docs_archive-02-14-docs-API-Reference-SAVE_LOAD) : API de sérialisation générale
-- [test_enhanced_minimal.lua](../../scripts/tests/test_enhanced_minimal.lua) : Test complet
-- [DebugJsonDump.hpp](../../src/Serialization/DebugJsonDump.hpp) : Implémentation C++
+- [test_enhanced_minimal.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_enhanced_minimal.lua) : Test complet
+- [DebugJsonDump.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Serialization/DebugJsonDump.hpp) : Implémentation C++
 
 ## Changelog
 

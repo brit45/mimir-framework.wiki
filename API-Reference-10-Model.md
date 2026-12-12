@@ -307,7 +307,7 @@ pour 256 Kio de texte et d'IDs. Il est invalidé si le tokenizer ou le mode
 Les logits sont recalculés avec les poids courants à chaque appel.
 
 Pour exporter ces résultats en JSON, voir
-[`vae_text_logits.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/inferences/vae_text_logits.lua) et le
+[`vae_text_logits.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/lua/inferences/vae_text_logits.lua) et le
 [guide VAEText](User-Guide-11-VAEText#prompt-naturel-et-logits).
 Ce script ajoute `reconstruction_active_ids` et `reconstruction_active`, limités
 aux positions de contenu du prompt, hors PAD/BOS/EOS, et affiche cette vue dans
@@ -507,7 +507,7 @@ Les appels `lumen_*` ci-dessous exigent un modèle courant `lumen_diffusion`
 construit, alloué et initialisé ou rechargé. Ils n'exécutent pas la boucle Lua
 complète : sélection des données, tokenizer, calibration, ordre des exemples,
 validation, feedback et sauvegardes restent gérés par
-[`train_lumen_diffusion.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/training/train_lumen_diffusion.lua).
+[`train_lumen_diffusion.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/lua/training/train_lumen_diffusion.lua).
 Le [guide Lumen](User-Guide-04-Training#lumen--partitions-et-descriptions)
 décrit ce parcours et ses règles de reprise.
 

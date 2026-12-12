@@ -58,4 +58,4 @@ Ajouter `--viz-taps` après `10` pour capturer les aperçus. Le fichier de sorti
 
 Le lanceur conserve son autocalibration par défaut. Il faut distinguer cette campagne contrôlée du lancement habituel avant de conclure que chaque étape interactive tient sous une seconde.
 
-Les [mesures JSON](Runtime-VAE-Subsecond-20261121.json) conservent les métriques de chaque étape, la configuration et les empreintes des comparaisons binaires.
+Les [mesures JSON](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-VAE-Subsecond-20261121.json) conservent les métriques de chaque étape, la configuration et les empreintes des comparaisons binaires.

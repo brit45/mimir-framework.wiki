@@ -499,7 +499,7 @@ mimir.async.stopMonitor()
 
 ## 🎯 Prochaines Étapes
 
-- [Advanced](../05-Advanced/) - Techniques avancées
+- [Advanced](https://github.com/brit45/mimir-framework/tree/develop/docs/docs_archive/2026-02-14/docs/05-Advanced) - Techniques avancées
 - [Debugging](docs_archive-02-14-docs-Advanced-05-Debugging) - Débug approfondi
 - [API Reference](docs_archive-02-14-docs-API-Reference-09-Htop-API)
 

@@ -14,14 +14,14 @@ Le runtime nécessite un SDK .NET 8 ou plus récent dans `PATH`, sur POSIX.
 compile un projet temporaire avec les références locales du SDK, puis l’exécute.
 La compilation fait donc partie du temps de lancement.
 
-Le [SDK IDE](../../ide/csharp/README.md) fournit aussi une façade `MimirApi`
+Le [SDK IDE](https://github.com/brit45/mimir-framework/blob/develop/ide/csharp/README.md) fournit aussi une façade `MimirApi`
 générée depuis ce même registre. Elle donne la complétion des namespaces et des
 méthodes, avec des appels natifs réels et des variantes `Results` conservant les
 tuples Lua. La façade est également injectée dans les scripts C#.
 
 ```sh
-./bin/mimir --csharp scripts/examples/bridge_smoke.csx
-./bin/mimir --csharp scripts/examples/bridge_onnx.csx
+./bin/mimir --csharp scripts/csharp/examples/bridge_smoke.csx
+./bin/mimir --csharp scripts/csharp/examples/bridge_onnx.csx
 ```
 
 Les fichiers `.csx` contiennent des instructions C# de premier niveau ; les
@@ -89,7 +89,7 @@ Le séparateur CLI `--` est consommé. `CONF`, `CONF_PATH`, `CONF_DIR` et
 `htop`, `Viz`, `viz` et `Serialization` sont disponibles directement.
 
 ```json
-{"csharp":{"scripts":[{"script":"scripts/examples/bridge_smoke.csx","args":["exemple"]}]}}
+{"csharp":{"scripts":[{"script":"scripts/csharp/examples/bridge_smoke.csx","args":["exemple"]}]}}
 ```
 
 Le mode `--conf` accepte aussi `csharp.script`, `run.csharp` et les blocs de

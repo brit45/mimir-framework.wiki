@@ -105,7 +105,7 @@ Le chargement de `/tmp/mimir_liens/dataset` trouve les items texte `alias` et
 
 ## Annotations JSON de l’éditeur Lumen
 
-Pour une image `portraits/photo.jpg`, le fichier `portraits/photo.json` peut contenir le document produit par [l’atelier d’annotation](../../annotator/README.md). Le loader reconnaît son objet `captions` et valide la description principale, le nom de l’image, les identifiants d’entités, les références et les boîtes normalisées.
+Pour une image `portraits/photo.jpg`, le fichier `portraits/photo.json` peut contenir le document produit par [l’atelier d’annotation](https://github.com/brit45/mimir-framework/blob/develop/annotator/README.md). Le loader reconnaît son objet `captions` et valide la description principale, le nom de l’image, les identifiants d’entités, les références et les boîtes normalisées.
 
 L’atelier possède une boîte de sélection de dossiers pour choisir le parent d’un
 nouveau dataset ou ouvrir un dataset existant afin de le modifier. Lors de
@@ -116,7 +116,7 @@ dossiers usuels (`masks/`, `segmentations/`) ou suffixés `_mask`,
 `-mask`, `.mask`, `_segmentation` et `-segmentation` sont associés à leur
 image par chemin relatif. Annoter calcule leur boîte englobante et préremplit
 une entité. Les détails d’utilisation et formats pris en charge figurent dans
-le [guide de l’atelier](../../annotator/README.md).
+le [guide de l’atelier](https://github.com/brit45/mimir-framework/blob/develop/annotator/README.md).
 
 ```json
 {
@@ -341,7 +341,7 @@ La profondeur et le budget se règlent avant le lancement :
 
 ```bash
 MIMIR_DATASET_PREFETCH=8 MIMIR_DATASET_PREFETCH_BYTES=67108864 \
-  ./run_mimir.sh --lua scripts/training/train_vae_conv.lua -- --help
+  ./run_mimir.sh --lua scripts/lua/training/train_vae_conv.lua -- --help
 ```
 
 L'exemple affiche l'aide du script avec ces réglages. Remplacer `--help` par
@@ -385,7 +385,7 @@ assert(Mimir.Dataset.load("/chemin/dataset", 64, 64, 1,
 local ok_ds, n_or_err = Mimir.Dataset.load("datasets.old/text")
 assert(ok_ds, n_or_err)
 
--- tokenizer doit exister (voir scripts/modules/base_tokenizer.lua, ou Mimir.Tokenizer)
+-- tokenizer doit exister (voir scripts/lua/modules/base_tokenizer.lua, ou Mimir.Tokenizer)
 local ok_seq, n_seq_or_err = Mimir.Dataset.prepare_sequences(512)
 assert(ok_seq, n_seq_or_err)
 print("sequences:", n_seq_or_err)

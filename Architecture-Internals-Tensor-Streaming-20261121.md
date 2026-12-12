@@ -43,4 +43,4 @@ Ce seuil forcé sert à exercer le mécanisme ; il n’est pas une recommandatio
 
 Le benchmark natif `RuntimeBench.VAEStepLatency` expose le nombre de blocs de poids paginés. La comparaison avant/après utilise des processus neufs et les mêmes configuration et seed, sans modifier les poids, pertes ou précisions du modèle.
 
-Logs locaux finaux : `/tmp/mimir-streaming-ctest-final.log`, `/tmp/mimir-streaming-models-final.log`, `/tmp/mimir-streamed-storage-asan.log`, `/tmp/mimir-streaming-lua.log`. Les [données du benchmark](Tensor-Streaming-20261121.json) conservent les métriques et conditions de comparaison.
+Logs locaux finaux : `/tmp/mimir-streaming-ctest-final.log`, `/tmp/mimir-streaming-models-final.log`, `/tmp/mimir-streamed-storage-asan.log`, `/tmp/mimir-streaming-lua.log`. Les [données du benchmark](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Tensor-Streaming-20261121.json) conservent les métriques et conditions de comparaison.

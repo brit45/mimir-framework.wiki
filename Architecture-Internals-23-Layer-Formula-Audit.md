@@ -305,8 +305,8 @@ Les tests supplémentaires et leurs oracles sont conservés dans le dépôt :
 
 - [Audit CPU](https://github.com/brit45/mimir-framework/blob/develop/Tests/test_cpu_formula_audit.cpp) et
   [commit des gradients](https://github.com/brit45/mimir-framework/blob/develop/Tests/test_gradient_commit.cpp).
-- [Oracles scalaires GPU](https://github.com/brit45/mimir-framework/blob/develop/scripts/tests/test_vendor_formula_audit.py),
-  [oracles séquentiels](https://github.com/brit45/mimir-framework/blob/develop/scripts/tests/test_gpu_sequence_formulas.py) et
+- [Oracles scalaires GPU](https://github.com/brit45/mimir-framework/blob/develop/scripts/python/tests/test_vendor_formula_audit.py),
+  [oracles séquentiels](https://github.com/brit45/mimir-framework/blob/develop/scripts/python/tests/test_gpu_sequence_formulas.py) et
   [équations indépendantes partagées](https://github.com/brit45/mimir-framework/blob/develop/Tests/sequence_formula_reference.hpp).
 - [NativeOps OpenCL/Vulkan](https://github.com/brit45/mimir-framework/blob/develop/Tests/test_portable_native_ops.cpp) : le mode
   `--formula-checks` exécute seulement les oracles indépendants ; le mode normal
@@ -318,8 +318,8 @@ Les tests supplémentaires et leurs oracles sont conservés dans le dépôt :
 Pour reproduire les oracles hôtes sans accélérateur :
 
 ```bash
-python3 scripts/tests/test_vendor_formula_audit.py
-python3 scripts/tests/test_gpu_sequence_formulas.py
+python3 scripts/python/tests/test_vendor_formula_audit.py
+python3 scripts/python/tests/test_gpu_sequence_formulas.py
 OMP_NUM_THREADS=1 MIMIR_RUNTIME_AUTOTUNE=0 \
   ctest --test-dir build --output-on-failure \
   -R '^(AutogradTest.FormulaAudit|RuntimeTest.GradientCommit)$'

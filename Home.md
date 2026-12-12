@@ -47,7 +47,7 @@ Pour construire l’architecture dans votre script, commencez par
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
   -DMIMIR_VIZ_BACKEND=NONE -DENABLE_VULKAN=OFF -DENABLE_OPENCL=OFF
 cmake --build build --parallel 2
-./run_mimir.sh --lua scripts/examples/inspect_vae_conv.lua
+./run_mimir.sh --lua scripts/lua/examples/inspect_vae_conv.lua
 ```
 
 ## Prologue

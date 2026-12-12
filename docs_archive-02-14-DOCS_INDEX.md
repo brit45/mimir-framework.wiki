@@ -20,8 +20,8 @@
 - **[docs/06-Contributing/HOWTO_ADD_LAYER.md](docs_archive-02-14-docs-Contributing-HOWTO_ADD_LAYER)** - Ajouter un layer
 
 ### Pour les Contributeurs
-- **[docs/06-Contributing/](docs/06-Contributing/)** - Guides de contribution
-- **[LICENSE](LICENSE)** - Licence GPL-2.0
+- **[docs/06-Contributing/](https://github.com/brit45/mimir-framework/tree/develop/docs/docs_archive/2026-02-14/docs/06-Contributing)** - Guides de contribution
+- **[LICENSE](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/LICENSE)** - Licence GPL-2.0
 
 ---
 
@@ -122,11 +122,11 @@ RELEASE_NOTES_2.1.0.md       # Notes v2.1.0
 ### Je veux créer mon premier modèle
 1. Lire [README.md](docs_archive-02-14-README#-quickstart)
 2. Suivre [docs/01-Getting-Started/01-Quick-Start.md](docs_archive-02-14-docs-Getting-Started-01-Quick-Start)
-3. Utiliser le template [scripts/templates/template_new_model.lua](scripts/templates/template_new_model.lua)
+3. Utiliser le template [scripts/lua/templates/template_new_model.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/templates/template_new_model.lua)
 
 ### Je veux comprendre l'architecture du framework
 1. Lire [TECHNICAL_STATUS.md](docs_archive-02-14-TECHNICAL_STATUS)
-2. Explorer [docs/04-Architecture-Internals/](docs/04-Architecture-Internals/)
+2. Explorer [docs/04-Architecture-Internals/](https://github.com/brit45/mimir-framework/tree/develop/docs/docs_archive/2026-02-14/docs/04-Architecture-Internals)
 3. Consulter [docs/LAYERS_REFERENCE.md](docs_archive-02-14-docs-LAYERS_REFERENCE)
 
 ### Je veux sauvegarder/charger des modèles
@@ -161,9 +161,9 @@ make test                           # Build et tests
 make clean                          # Nettoyage
 
 # Vérifications
-./scripts/quick_check.sh            # Vérification rapide
-./scripts/check_ready_for_strict.sh # Vérif pré-migration
-./scripts/generate_op_coverage.sh   # Génération coverage
+./scripts/bash/quick_check.sh            # Vérification rapide
+./scripts/bash/check_ready_for_strict.sh # Vérif pré-migration
+./scripts/bash/generate_op_coverage.sh   # Génération coverage
 
 # Exemples et démos
 ./bin/mimir --demo transformer      # Démo Transformer
@@ -172,7 +172,7 @@ make clean                          # Nettoyage
 
 ### Templates
 ```
-scripts/templates/
+scripts/lua/templates/
 ├── template_new_model.lua          # Template modèle de base
 ├── template_training_loop.lua      # Template boucle entraînement
 └── template_architecture.lua       # Template architecture custom
@@ -212,7 +212,7 @@ Commencez par [README.md](docs_archive-02-14-README), puis suivez [docs/01-Getti
 Utilisez le nouveau système de sérialisation. Voir [docs/SAVE_LOAD.md](docs_archive-02-14-docs-SAVE_LOAD).
 
 ### Où sont les exemples ?
-Dans `scripts/examples/` et `scripts/demos/`. Utilisez les templates dans `scripts/templates/`.
+Dans `scripts/lua/examples/`. Utilisez les templates dans `scripts/lua/templates/`.
 
 ### Comment migrer du code legacy ?
 Consultez [LEGACY_CLEANUP_COMPLETE.md](docs_archive-02-14-LEGACY_CLEANUP_COMPLETE) pour les fonctions obsolètes et leurs remplacements.

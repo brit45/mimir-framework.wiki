@@ -3,12 +3,12 @@
 ## ✅ Résumé des Modifications
 
 ### Fichiers Modifiés
-1. **[src/Layers.hpp](../../src/Layers.hpp#L403-L519)** - Implémentation principale de Conv2D
-2. **[src/Model.cpp](../../src/Model.cpp#L934-L941)** - Simplification de computeConv2D
+1. **[src/Layers.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Layers.hpp#L403-L519)** - Implémentation principale de Conv2D
+2. **[src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Model.cpp#L934-L941)** - Simplification de computeConv2D
 
 ### Scripts de Test Créés
-1. **[scripts/test_conv2d_simple.lua](../../scripts/tests/test_conv2d_simple.lua)** - Test unitaire simple
-2. **[scripts/test_conv2d.lua](../../scripts/tests/test_conv2d.lua)** - Test complet avec statistiques
+1. **[scripts/lua/test_conv2d_simple.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_conv2d_simple.lua)** - Test unitaire simple
+2. **[scripts/lua/test_conv2d.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_conv2d.lua)** - Test complet avec statistiques
 
 ## 🚀 Améliorations Apportées
 

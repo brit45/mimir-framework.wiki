@@ -126,7 +126,7 @@ La reconnaissance d'une extension ne prouve pas qu'un modèle accepte la modalit
 FFmpeg est optionnel pour les chemins média qui l'utilisent. Un chemin de fichier
 ou des octets compressés ne sont pas un tenseur de pixels ou de samples audio.
 
-L'[atelier d'annotation](../../annotator/README.md) produit des sidecars JSON
+L'[atelier d'annotation](https://github.com/brit45/mimir-framework/blob/develop/annotator/README.md) produit des sidecars JSON
 contenant captions, entités, boîtes, masques et relations. Pour un sidecar
 structuré reconnu, `captions.primary` est la description principale ; une
 annotation invalide n'est pas remplacée silencieusement par un ancien `.txt`.

@@ -144,11 +144,11 @@ Alias de tables : `model`, `architectures`, `tokenizer`, `dataset`, `Memory`,
 `Mimir.Model`.
 
 Il n'existe pas de global `Mimir.Args` : utilisez
-`dofile(ROOTWORK.."/scripts/modules/args.lua")` puis `Args.parse(arg)`.
+`dofile(ROOTWORK.."/scripts/lua/modules/args.lua")` puis `Args.parse(arg)`.
 
 ## Étapes suivantes
 
 - [Vue d'ensemble de l'API](API-Reference-00-API-Overview)
 - [Doctypes C/C++](Doctypes-00-INDEX)
-- [Stub EmmyLua](../../ide/lua/mimir-api.lua)
+- [Stub EmmyLua](https://github.com/brit45/mimir-framework/blob/develop/ide/lua/mimir-api.lua)
 - [`Mimir.IO`](API-Reference-21-IO)

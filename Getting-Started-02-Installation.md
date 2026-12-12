@@ -45,7 +45,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
   -DMIMIR_ENABLE_TESTS=ON
 cmake --build build --parallel 2
 ./run_mimir.sh --help
-./run_mimir.sh --lua scripts/tests/test_serialization_smoke.lua
+./run_mimir.sh --lua scripts/lua/tests/test_serialization_smoke.lua
 ```
 
 Ce smoke test vérifie la création et la sérialisation d'un petit modèle. Il
@@ -158,8 +158,6 @@ Les détails des SDK et du cache de sources Lua/SQLite sont dans le
 [guide de compilation des cibles](https://github.com/brit45/mimir-framework/blob/develop/firmware/README.md).
 
 ### Profil matériel bare metal et déploiement
-
-> **Extensions locales non publiées :** les nouvelles options et interfaces de cette section nécessitent le checkout qui contient leur implémentation. Elles ne sont pas encore distribuées par le code de `develop` dans cette publication documentaire.
 
 En cible bare metal, le questionnaire demande les programmes, la RAM, le SIMD,
 les interfaces, le stockage, les entrées, les archives GPU/réseau du développeur

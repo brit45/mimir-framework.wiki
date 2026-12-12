@@ -3,7 +3,7 @@
 ## ✅ Modifications Complétées
 
 ### 1. Structure SaveOptions étendue
-**Fichier**: [src/Serialization/Serialization.hpp](../../src/Serialization/Serialization.hpp#L38-L49)
+**Fichier**: [src/Serialization/Serialization.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Serialization/Serialization.hpp#L38-L49)
 
 Ajout des options Enhanced Debug JSON v1.1.0 directement dans `SaveOptions` :
 ```cpp
@@ -21,7 +21,7 @@ struct SaveOptions {
 ```
 
 ### 2. Implémentation C++ modifiée
-**Fichier**: [src/Serialization/Serialization.cpp](../../src/Serialization/Serialization.cpp#L35-L49)
+**Fichier**: [src/Serialization/Serialization.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Serialization/Serialization.cpp#L35-L49)
 
 Conversion automatique de `SaveOptions` vers `DebugJsonOptions` :
 ```cpp
@@ -45,7 +45,7 @@ case CheckpointFormat::DebugJson: {
 ```
 
 ### 3. Bindings Lua étendus
-**Fichier**: [src/LuaScripting.cpp](../../src/LuaScripting.cpp#L1171-L1213)
+**Fichier**: [src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LuaScripting.cpp#L1171-L1213)
 
 Parsing des nouvelles options depuis Lua :
 ```cpp
@@ -60,7 +60,7 @@ lua_pop(L, 1);
 ```
 
 ### 4. API Lua documentée
-**Fichier**: [mimir-api.lua](../../mimir-api.lua#L1237-L1249)
+**Fichier**: [mimir-api.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/mimir-api.lua#L1237-L1249)
 
 Annotations EmmyLua complètes :
 ```lua
@@ -103,7 +103,7 @@ Mimir.Serialization.save_enhanced_debug("debug.json", {
 ## ✅ Tests Validés
 
 ### Test 1: API Unifiée
-**Fichier**: [scripts/tests/test_unified_api.lua](../../scripts/tests/test_unified_api.lua)
+**Fichier**: [scripts/lua/tests/test_unified_api.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_unified_api.lua)
 
 Résultats :
 ```
@@ -114,7 +114,7 @@ Résultats :
 ```
 
 ### Test 2: Benchmark Conv Training
-**Fichier**: [scripts/benchmarks/benchmark_conv_train.lua](../../scripts/benchmarks/benchmark_conv_train.lua)
+**Fichier**: [scripts/lua/benchmarks/benchmark_conv_train.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/benchmarks/benchmark_conv_train.lua)
 
 Utilise maintenant l'API unifiée avec options v1.1.0 :
 ```lua
@@ -170,7 +170,7 @@ Mimir.Serialization.save("debug.json", "debug_json", {
 
 - [Enhanced Debug JSON Format](docs_archive-02-14-docs-API-Reference-ENHANCED_DEBUG_JSON) - Guide complet v1.1.0
 - [Serialization API](docs_archive-02-14-docs-API-Reference-SAVE_LOAD) - Documentation générale
-- [Test Unitaire](../../scripts/tests/test_unified_api.lua) - Exemples d'utilisation
+- [Test Unitaire](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/scripts/lua/tests/test_unified_api.lua) - Exemples d'utilisation
 
 ## ✅ Résultat
 

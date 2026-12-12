@@ -99,7 +99,7 @@ suivant du thread d'entraînement, pas au moment où le clavier est lu.
 
 La configuration `viz_config.visualization` règle la fenêtre. Elle ne modifie
 ni la topologie ni l'optimiseur. Dans les scripts qui utilisent le parseur
-commun [args.lua](https://github.com/brit45/mimir-framework/blob/develop/scripts/modules/args.lua), `--htop`, `--viz`,
+commun [args.lua](https://github.com/brit45/mimir-framework/blob/develop/scripts/lua/modules/args.lua), `--htop`, `--viz`,
 `--no-htop`, `--no-viz`, `--csv` et `--csv-path` jouent ce rôle. Ces arguments
 ne sont pas automatiquement interprétés par le petit script ci-dessus.
 
@@ -299,7 +299,7 @@ dans l'éditeur doivent rester des caractères : une touche C entrée dans une
 valeur ne doit pas déclencher une seconde ouverture de menu.
 
 Les renderers de scène des hôtes QT/GTK/WEB sont dans
-[`src/viz/renderers`](https://github.com/brit45/mimir-framework/blob/develop/src/viz/renderers). Leurs primitives, le découpage
+[`src/viz/renderers`](https://github.com/brit45/mimir-framework/tree/develop/src/viz/renderers). Leurs primitives, le découpage
 du texte et le contrat de `VizWindow.hpp` doivent rester cohérents. Une
 modification du panneau commun ne demande pas de recréer trois panneaux
 spécifiques aux toolkits.

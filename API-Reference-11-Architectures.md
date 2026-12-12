@@ -126,7 +126,7 @@ for _, dt in ipairs(Mimir.Architectures.dtypes()) do
 end
 ```
 
-> Astuce : le script `scripts/tools/inspect_architectures.lua` affiche tout cela
+> Astuce : le script `scripts/lua/tools/inspect_architectures.lua` affiche tout cela
 > sous forme de tableaux colorés (`-a` pour archis + dtypes, `-l <arch> -p` pour
 > les paramètres d’une archi, `-d` pour les dtypes seuls).
 
@@ -162,7 +162,7 @@ Cette liste décrit les clés effectivement enregistrées. Les alias acceptés p
 documentaire potentiellement ancienne :
 
 ```bash
-./run_mimir.sh --lua scripts/tools/inspect_architectures.lua -- -a
+./run_mimir.sh --lua scripts/lua/tools/inspect_architectures.lua -- -a
 ```
 
 Le nombre affiché au démarrage peut être supérieur : les sources `.mpk` et
@@ -406,7 +406,7 @@ G et D ; zéro le désactive. Les normes publiées sont celles avant clipping.
 Les métriques comprennent `d_real`, `d_fake`, `d_loss` (leur moyenne),
 `d_grad_norm`, `d_updates=1`, `g_adv` et `content_l1`, en plus de la norme du
 gradient générateur. Le script
-[`train_gan_style.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/training/train_gan_style.lua) ajoute
+[`train_gan_style.lua`](https://github.com/brit45/mimir-framework/blob/develop/scripts/lua/training/train_gan_style.lua) ajoute
 les retournements horizontaux indépendants des domaines
 (`--flip-probability`, défaut `0.5`) et sauvegarde les réglages dans
 `gan_state.txt` v2. Voir les [options d'entraînement et de reprise](User-Guide-04-Training#sélection-commune-des-datasets).
@@ -452,7 +452,7 @@ qui n'en possède pas. Voir la [référence sampling](API-Reference-25-Diffusion
 
 Ces architectures sont conçues pour charger/refléter des checkpoints HuggingFace/PyTorch
 (SDXL notamment). Utilisez-les avec un mapping JSON et `Mimir.Serialization.load(...)`.
-Voir les scripts d'exemple dans `scripts/inferences/`.
+Voir les scripts d'exemple dans `scripts/lua/inferences/`.
 
 **`external_safetensors_base`** — Base non-exécutable qui reflète exactement les clés d'un
 checkpoint safetensors externe (utile pour inspecter/mapper un fichier source).
@@ -539,12 +539,12 @@ propre ; `epsilon` préserve les anciens graphes et checkpoints. Les configurati
 Lumen fournies utilisent sample pour les nouveaux runs. Le type ne peut pas être
 changé en reprise, car les poids de la tête n'ont pas la même signification.
 
-La configuration [`lumen_causal.json`](../../configs/lumen_causal.json) décrit les composants locaux et
+La configuration [`lumen_causal.json`](https://github.com/brit45/mimir-framework/blob/develop/configs/lumen_causal.json) décrit les composants locaux et
 les dimensions effectives du VAE. Pour assembler un checkpoint initial sans
 entraînement :
 
 ```bash
-./run_mimir.sh --lua scripts/training/prepare_lumen.lua -- \
+./run_mimir.sh --lua scripts/lua/training/prepare_lumen.lua -- \
   --config configs/lumen_causal.json --out checkpoint/lumen-causal-prepared
 ```
 
@@ -566,7 +566,7 @@ checkpoint Lumen, sans remplacer ces poids par ceux du causal d’origine.
 Exemple de reprise dans un nouveau dossier (une époque supplémentaire) :
 
 ```bash
-./run_mimir.sh --lua scripts/training/train_lumen_diffusion.lua -- \
+./run_mimir.sh --lua scripts/lua/training/train_lumen_diffusion.lua -- \
   --config configs/lumen_causal.json --resume checkpoint/lumen-causal/final \
   --text-conditioning causal_lm --text-causal-trainable true \
   --dataset datasets/coco/train2017 --out checkpoint/lumen-causal-finetuned \
@@ -596,7 +596,7 @@ ces cas ne constituent pas automatiquement un ensemble de validation indépendan
 Le [guide Lumen](User-Guide-04-Training#lumen--partitions-et-descriptions)
 décrit le filtre de descriptions, les annotations partielles, la validation
 depuis du bruit, le scheduling LR et la reprise. Les tests
-[fine-tuning causal](https://github.com/brit45/mimir-framework/blob/develop/scripts/tests/test_lumen_causal_training.py) et
+[fine-tuning causal](https://github.com/brit45/mimir-framework/blob/develop/scripts/python/tests/test_lumen_causal_training.py) et
 [génération native](https://github.com/brit45/mimir-framework/blob/develop/Tests/test_lumen_generation_learning.cpp) contrôlent
 des propriétés sur des fixtures synthétiques ; ils ne démontrent pas la qualité
 des images d'un modèle entraîné sur un dataset utilisateur.

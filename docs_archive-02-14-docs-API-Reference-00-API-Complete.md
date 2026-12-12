@@ -85,7 +85,7 @@ Mimir.Serialization.save("checkpoints/run1/final.safetensors", "safetensors")
 Mimir.Tokenizer.save("checkpoints/run1/MIMIR_Tokenizer.json")
 ```
 
-> Source de vérité: le stub IDE [mimir-api.lua](../../../mimir-api.lua) est synchronisé avec l’implémentation C++ ([src/LuaScripting.cpp](../../../src/LuaScripting.cpp)).
+> Source de vérité: le stub IDE [mimir-api.lua](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/mimir-api.lua) est synchronisé avec l’implémentation C++ ([src/LuaScripting.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/src/LuaScripting.cpp)).
 
 ---
 
@@ -1367,7 +1367,7 @@ Mimir.Viz.update()
 
 - **Code source** : `/src/LuaScripting.cpp`, `/src/LuaScripting.hpp`
 - **Stub IDE** : `mimir-api.lua`
-- **Exemples** : `/scripts/*.lua`
+- **Exemples** : `/scripts/lua/*.lua`
 - **Documentation** : `/docs/LUA_API.md`, `/docs/PIPELINE_API.md`
 
 ---

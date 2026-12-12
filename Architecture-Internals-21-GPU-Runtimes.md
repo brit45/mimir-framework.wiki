@@ -342,7 +342,7 @@ CPU. Pour régénérer les fichiers, il faut Python 3, `glslangValidator` et
 `spirv-val` :
 
 ```bash
-python3 scripts/dev/generate_portable_reference.py
+python3 scripts/python/dev/generate_portable_reference.py
 ```
 
 Cette génération a été exécutée lors de l'implémentation. Les builds ordinaires
@@ -400,7 +400,7 @@ automatiquement une architecture Primer dans les modèles existants.
 
 Les calculs CPU sont dans `cpu/PrimerKernels.hpp`. Les algorithmes device sont
 définis dans `cuda/CudaPrimerOps.cuh`, puis traduits en OpenCL/SPIR-V par
-`scripts/dev/generate_portable_reference.py`. `portable/PortablePrimerOps.hpp`
+`scripts/python/dev/generate_portable_reference.py`. `portable/PortablePrimerOps.hpp`
 prépare les appels et publie les résultats seulement après validation complète.
 Les kernels attribuent chaque sortie ou gradient d'entrée à une invocation,
 sans atomique flottante. Le backward de `ReduceProd` recalcule le produit des
@@ -441,7 +441,7 @@ comparaisons adaptées au FP32, y compris pour les très petites valeurs.
 
 Lors de l'intégration du 8 novembre 2026, les 11 tests CPU ciblés et les trois
 tests Vulkan `VULKANNativeOps`, `VulkanCausalSequence` et `VulkanPrimerOps` passent.
-Le scénario `scripts/tests/test_primer_ops.lua` passe aussi via `run_mimir.sh`,
+Le scénario `scripts/lua/tests/test_primer_ops.lua` passe aussi via `run_mimir.sh`,
 avec backward, mise à jour des poids et rechargement du checkpoint. Ces résultats
 ne valident ni les performances, ni une exécution OpenCL/CUDA/ROCm de ces types.
 
@@ -538,8 +538,6 @@ matérielle. Les tests `RuntimeTest.GpuFusionPacking`,
 budgets, les décisions, l’isolation, l’invalidation et les choix CPU.
 
 ## Fournisseurs GPU statiques bare metal
-
-> **Statut :** le pont de fournisseurs statiques de cette section est une implémentation locale non encore publiée. Les backends OS décrits ailleurs dans cette page sont indépendants.
 
 Les images autonomes peuvent lier des runtimes matériels fournis par le
 développeur, sans activer les branches des SDK GPU de l'OS. Chaque API choisie

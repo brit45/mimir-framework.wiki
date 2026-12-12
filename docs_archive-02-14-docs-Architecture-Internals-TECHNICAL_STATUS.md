@@ -328,13 +328,13 @@ Voir : `docs/02-User-Guide/03-Predefined-Architectures.md`.
 
 ### Tests Lua (présents dans le repo)
 
-Les tests/scripts de validation sont dans `scripts/tests/` (ex: `test_lua_api.lua`, `test_serialization_formats.lua`, `test_memory_safety.lua`).
+Les tests/scripts de validation sont dans `scripts/lua/tests/` (ex: `test_lua_api.lua`, `test_serialization_formats.lua`, `test_memory_safety.lua`).
 
 ### Scripts de Validation
 
 ```bash
 # Exemple : lancer un test Lua
-./bin/mimir --lua scripts/tests/test_lua_api.lua
+./bin/mimir --lua scripts/lua/tests/test_lua_api.lua
 ```
 
 ---
@@ -461,7 +461,7 @@ cd build && ctest
 4. Passer les tests (`make test`)
 5. Soumettre une Pull Request
 
-Voir [docs/06-Contributing/](docs/06-Contributing/) pour les détails.
+Voir [docs/06-Contributing/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/04-Architecture-Internals/docs/06-Contributing) pour les détails.
 
 ---
 

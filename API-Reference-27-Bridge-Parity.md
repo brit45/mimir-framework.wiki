@@ -9,11 +9,11 @@ entre appels. Les calculs ne sont pas réimplémentés dans les clients.
 
 | Bridge | Exécution | Aide IDE |
 | --- | --- | --- |
-| Lua | `./bin/mimir --lua script.lua` | [EmmyLua](../../ide/lua/mimir-api.lua) |
-| JavaScript | `./bin/mimir --js script.mjs` | [TypeScript](../../ide/javascript/mimir.d.ts) et [composition nn](../../ide/javascript/nn.d.ts) |
-| Rust | `./bin/mimir --rust script.rs` | [crate std-only](../../ide/rust/Cargo.toml) |
-| C# | `./bin/mimir --csharp script.csx` | [SDK et façade](../../ide/csharp/README.md) |
-| REST | `./bin/mimir --rest 8765` | [OpenAPI](../../ide/rest/openapi.json) et [requêtes HTTP](../../ide/rest/mimir.http) |
+| Lua | `./bin/mimir --lua script.lua` | [EmmyLua](https://github.com/brit45/mimir-framework/blob/develop/ide/lua/mimir-api.lua) |
+| JavaScript | `./bin/mimir --js script.mjs` | [TypeScript](https://github.com/brit45/mimir-framework/blob/develop/ide/javascript/mimir.d.ts) et [composition nn](https://github.com/brit45/mimir-framework/blob/develop/ide/javascript/nn.d.ts) |
+| Rust | `./bin/mimir --rust script.rs` | [crate std-only](https://github.com/brit45/mimir-framework/blob/develop/ide/rust/Cargo.toml) |
+| C# | `./bin/mimir --csharp script.csx` | [SDK et façade](https://github.com/brit45/mimir-framework/blob/develop/ide/csharp/README.md) |
+| REST | `./bin/mimir --rest 8765` | [OpenAPI](https://github.com/brit45/mimir-framework/blob/develop/ide/rest/openapi.json) et [requêtes HTTP](https://github.com/brit45/mimir-framework/blob/develop/ide/rest/mimir.http) |
 
 Les bridges externes et REST nécessitent un OS POSIX. Node.js, `rustc` ou un
 SDK .NET 8+ est requis pour son langage respectif. Le serveur REST utilise le
@@ -26,7 +26,7 @@ lancent pas de processus Node/.NET/rustc ni de serveur HTTP.
 
 ## Noms, arguments et résultats
 
-Chaque méthode du [manifeste](../../ide/api-manifest.json) conserve son nom et
+Chaque méthode du [manifeste](https://github.com/brit45/mimir-framework/blob/develop/ide/api-manifest.json) conserve son nom et
 ses arguments positionnels Lua. Les alias globaux, `CONF`, `CONF_PATH`,
 `CONF_DIR`, `ROOTWORK` et `arg` sont disponibles dans les langages externes.
 `arg[0]` contient le script et `arg[1]` le premier argument utilisateur.
@@ -117,8 +117,8 @@ Le mode `--conf` accepte une section `rest`, `run.rest` ou une tâche contenant
 ## Génération et vérification
 
 ```sh
-python3 scripts/tools/generate_ide_helpers.py --binary ./bin/mimir
-python3 scripts/tools/generate_ide_helpers.py --binary ./bin/mimir --check
+python3 scripts/python/tools/generate_ide_helpers.py --binary ./bin/mimir
+python3 scripts/python/tools/generate_ide_helpers.py --binary ./bin/mimir --check
 ctest --test-dir build --output-on-failure -R '^BridgeTest\.'
 cargo test --offline --all-targets --manifest-path ide/rust/Cargo.toml
 dotnet build ide/csharp/Mimir.csproj --configfile ide/csharp/NuGet.Config

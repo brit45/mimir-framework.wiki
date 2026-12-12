@@ -144,8 +144,8 @@ Ces fichiers sont conservés pour référence historique mais mentionnés dans D
 
 **Documentation structurée:**
 1. [docs/00-INDEX.md](docs_archive-02-14-docs-00-INDEX) → Point d'entrée docs/
-2. [docs/01-Getting-Started/](docs/01-Getting-Started/) → Démarrage
-3. [docs/02-User-Guide/](docs/02-User-Guide/) → Guide utilisateur
+2. [docs/01-Getting-Started/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/Archives/docs/01-Getting-Started) → Démarrage
+3. [docs/02-User-Guide/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/Archives/docs/02-User-Guide) → Guide utilisateur
 4. etc.
 
 ---

@@ -14,7 +14,7 @@ L’API objet `Mimir.nn`, propre au bridge JS, compose les graphes de prototypes
 Lua reste une dépendance du moteur.
 
 ```sh
-./run_mimir.sh --js scripts/examples/bridge_smoke.js
+./run_mimir.sh --js scripts/js/examples/bridge_smoke.js
 ```
 
 Chaque appel est synchrone et exécuté immédiatement dans le processus Mímir.
@@ -170,10 +170,10 @@ séparément avec `save`. Les scripts de modules et de compilation MPK du
 framework doivent être accessibles sous `ROOTWORK`. Le rechargement du graphe
 valide les opérateurs pris en charge par `custom_graph`.
 
-L’exemple complet est [js_architecture.js](https://github.com/brit45/mimir-framework/blob/develop/scripts/examples/js_architecture.js) :
+L’exemple complet est [js_architecture.js](https://github.com/brit45/mimir-framework/blob/develop/scripts/js/examples/js_architecture.js) :
 
 ```sh
-./run_mimir.sh --js scripts/examples/js_architecture.js -- /tmp/prototype.mpk
+./run_mimir.sh --js scripts/js/examples/js_architecture.js -- /tmp/prototype.mpk
 ```
 
 ## Sérialisation ONNX
@@ -185,11 +185,11 @@ vers une implémentation JavaScript. Le format `"onnx"` exporte un graphe d’in
 reconnaît automatiquement. Les autres formats restent `"safetensors"`,
 `"raw_folder"` et `"debug_json"` (ce dernier en écriture seulement).
 
-L’exemple [bridge_onnx.js](https://github.com/brit45/mimir-framework/blob/develop/scripts/examples/bridge_onnx.js) construit un
+L’exemple [bridge_onnx.js](https://github.com/brit45/mimir-framework/blob/develop/scripts/js/examples/bridge_onnx.js) construit un
 petit graphe compatible, exporte ses poids, les relit et exécute une prédiction :
 
 ```sh
-./run_mimir.sh --js scripts/examples/bridge_onnx.js -- /tmp/model.onnx
+./run_mimir.sh --js scripts/js/examples/bridge_onnx.js -- /tmp/model.onnx
 ```
 
 ```js
@@ -226,7 +226,7 @@ que les tâches existantes. Les chemins de scripts restent relatifs au répertoi
 courant, comme pour Lua.
 
 ```json
-{"js":{"scripts":[{"script":"scripts/examples/bridge_smoke.js","args":["example"]}]}}
+{"js":{"scripts":[{"script":"scripts/js/examples/bridge_smoke.js","args":["example"]}]}}
 ```
 
 ## Transport et limites
@@ -235,7 +235,7 @@ Node.js communique avec le processus C++ via un canal POSIX dédié, distinct de
 stdin/stdout/stderr. Les arguments ne passent ni par un shell ni par des variables
 d'environnement globales. L'implémentation actuelle cible les plateformes POSIX.
 
-Les helpers IDE sont centralisés dans [ide/javascript](../../ide/javascript/mimir.d.ts) ; voir [la configuration des éditeurs](../../ide/README.md).
+Les helpers IDE sont centralisés dans [ide/javascript](https://github.com/brit45/mimir-framework/blob/develop/ide/javascript/mimir.d.ts) ; voir [la configuration des éditeurs](https://github.com/brit45/mimir-framework/blob/develop/ide/README.md).
 
 Le [transport commun](API-Reference-27-Bridge-Parity) conserve les `BigInt` signés 64 bits,
 NaN, les infinis, le zéro négatif, les chaînes binaires explicites et les fonctions

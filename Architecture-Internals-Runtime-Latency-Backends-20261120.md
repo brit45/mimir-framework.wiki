@@ -69,7 +69,7 @@ Ces benchmarks appellent explicitement le runtime natif, avec vérification de
 capacité ; ils ne mesurent pas le planificateur ni le temps complet d'un modèle.
 Les temps CPU/GPU ne sont pas extrapolés entre architectures. Sur ce GPU utilisé
 par le bureau, les mesures présentent des gains et des écarts dans les deux
-sens. Le [rapport JSON complet](Runtime-Latency-Backends-20261120.json) conserve
+sens. Le [rapport JSON complet](https://github.com/brit45/mimir-framework/blob/develop/docs/04-Architecture-Internals/Runtime-Latency-Backends-20261120.json) conserve
 tous les cas, y compris ceux sans amélioration. Le gain du composant hôte ne
 constitue donc pas une promesse de gain global OpenCL/Vulkan.
 
@@ -107,7 +107,7 @@ Après recompilation, sur le GPU AMD de cette machine :
 ```sh
 RUSTICL_ENABLE=radeonsi \
 VK_DRIVER_FILES=/usr/share/vulkan/icd.d/radeon_icd.json \
-OMP_NUM_THREADS=10 python3 scripts/tests/test_backend_latency.py \
+OMP_NUM_THREADS=10 python3 scripts/python/tests/test_backend_latency.py \
   --baseline /tmp/mimir-backends-before --repeats 7 \
   --backends CPU OPENCL VULKAN CUDA ROCM --output /tmp/mimir-backends.json
 ./build/Tests/RuntimeBench.GradientCommit

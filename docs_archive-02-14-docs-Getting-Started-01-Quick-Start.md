@@ -391,7 +391,7 @@ Vérifiez :
 
 ## 📖 Prochaines Étapes
 
-1. **Tutoriels** : Consultez les autres guides dans [Getting Started](../01-Getting-Started/)
+1. **Tutoriels** : Consultez les autres guides dans [Getting Started](https://github.com/brit45/mimir-framework/tree/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started)
 2. **API Lua** : Voir [API Reference](docs_archive-02-14-docs-API-Reference-00-API-Complete) pour la référence complète
 3. **Exemples** : Explorez `scripts/` pour plus d'exemples
 4. **Architecture** : Lisez [System Architecture](docs_archive-02-14-docs-Architecture-Internals-01-System-Architecture) pour comprendre le design
@@ -401,7 +401,7 @@ Vérifiez :
 ## 🎯 Ressources
 
 - **Documentation** : [INDEX](docs_archive-02-14-docs-00-INDEX)
-- **Scripts Exemples** : `scripts/example_*.lua`
+- **Scripts Exemples** : `scripts/lua/example_*.lua`
 - **Config Exemples** : `config.json`
 - **Code Exemples** : `examples/*.cpp`
 

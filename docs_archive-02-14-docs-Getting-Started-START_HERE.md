@@ -46,7 +46,7 @@ sudo apt-get install -y g++ make liblua5.3-dev libsfml-dev liblz4-dev
 make -j$(nproc)
 
 # Test rapide
-LUA_PATH='scripts/modules/?.lua;;' ./bin/mimir --lua scripts/demos/demo_unet.lua
+LUA_PATH='scripts/lua/modules/?.lua;;' ./bin/mimir --lua scripts/demos/demo_unet.lua
 ```
 
 **Résultat attendu:** Le binaire `bin/mimir` est créé (~2.2 MB) et une démo Transformer s'exécute.
@@ -120,7 +120,7 @@ Ce fichier contient TOUT :
 
 ### Apprendre les Bases
 
-**Dossier:** [docs/01-Getting-Started/](docs/01-Getting-Started/)
+**Dossier:** [docs/01-Getting-Started/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/01-Getting-Started)
 
 Guides disponibles:
 1. ✅ [Quick Start](docs_archive-02-14-docs-Getting-Started-01-Quick-Start) - Premier modèle en 5 minutes
@@ -132,7 +132,7 @@ Guides disponibles:
 
 ### Créer des Modèles Avancés
 
-**Dossier:** [docs/02-User-Guide/](docs/02-User-Guide/)
+**Dossier:** [docs/02-User-Guide/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/02-User-Guide)
 
 Guides avancés:
 - 🤖 [Model Creation](docs_archive-02-14-docs-User-Guide-02-Model-Creation)
@@ -143,7 +143,7 @@ Guides avancés:
 ### Consulter les Références
 
 **Fichiers clés:**
-- 📘 [docs/03-API-Reference/](docs/03-API-Reference/) - 114 fonctions documentées
+- 📘 [docs/03-API-Reference/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/03-API-Reference) - 114 fonctions documentées
 - 📚 [docs/LAYERS_REFERENCE.md](docs_archive-02-14-docs-API-Reference-LAYERS_REFERENCE) - 67 layers
 - 💾 [docs/SAVE_LOAD.md](docs_archive-02-14-docs-Getting-Started-docs-Getting-Started-05-Save-Load) - Système de sérialisation v2.3
 - ⚡ [docs/PERFORMANCE.md](docs_archive-02-14-docs-Getting-Started-docs-Advanced-PERFORMANCE) - Benchmarks
@@ -156,18 +156,18 @@ Guides avancés:
 1. ✅ Lire [README.md](docs_archive-02-14-README)
 2. ✅ Compiler et tester
 3. ✅ Créer un premier modèle
-4. ✅ Parcourir [docs/01-Getting-Started/](docs/01-Getting-Started/)
+4. ✅ Parcourir [docs/01-Getting-Started/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/01-Getting-Started)
 
 ### Intermédiaire (1 journée)
 1. ✅ Lire [TECHNICAL_STATUS.md](docs_archive-02-14-docs-Architecture-Internals-TECHNICAL_STATUS)
-2. ✅ Explorer [docs/02-User-Guide/](docs/02-User-Guide/)
-3. ✅ Essayer les templates dans [scripts/templates/](scripts/templates/)
+2. ✅ Explorer [docs/02-User-Guide/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/02-User-Guide)
+3. ✅ Essayer les templates dans [scripts/lua/templates/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/scripts/lua/templates)
 4. ✅ Créer une architecture custom
 
 ### Avancé (1 semaine)
-1. ✅ Étudier [docs/04-Architecture-Internals/](docs/04-Architecture-Internals/)
+1. ✅ Étudier [docs/04-Architecture-Internals/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs/04-Architecture-Internals)
 2. ✅ Lire [docs/HOWTO_ADD_LAYER.md](docs_archive-02-14-docs-Contributing-HOWTO_ADD_LAYER)
-3. ✅ Explorer le code source dans [src/](src/)
+3. ✅ Explorer le code source dans [src/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/src)
 4. ✅ Contribuer au projet
 
 ---
@@ -190,16 +190,16 @@ Guides avancés:
 ### Documentation
 - **Index complet:** [DOCS_INDEX.md](docs_archive-02-14-DOCS_INDEX)
 - **FAQ:** Voir [DOCS_INDEX.md#-faq](docs_archive-02-14-DOCS_INDEX#-faq)
-- **Guides:** [docs/](docs/)
+- **Guides:** [docs/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/docs)
 
 ### Support
 - **Issues:** [GitHub Issues](https://github.com/votre-repo/mimir/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/votre-repo/mimir/discussions)
 
 ### Exemples
-- **Templates:** [scripts/templates/](scripts/templates/)
-- **Démos:** [scripts/demos/](scripts/demos/)
-- **Exemples:** [scripts/examples/](scripts/examples/)
+- **Templates:** [scripts/lua/templates/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/scripts/lua/templates)
+- **Démos:** [scripts/demos/](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/01-Getting-Started/scripts/demos)
+- **Exemples:** [scripts/lua/examples/](https://github.com/brit45/mimir-framework/tree/develop/scripts/lua/examples)
 
 ---
 

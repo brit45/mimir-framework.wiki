@@ -19,7 +19,7 @@ l’entraînement et le thread Viz restent dans Mímir.
 
 ## Icône et état des validations
 
-Le [SVG canonique](../../assets/viz/mimir.svg) est la source de l'icône Mímir :
+Le [SVG canonique](https://github.com/brit45/mimir-framework/blob/develop/assets/viz/mimir.svg) est la source de l'icône Mímir :
 icônes de fenêtre SFML, Qt et GTK, splash et logo permanent du panneau Metrics,
 ainsi que petit logo en couleurs dans l'en-tête Htop. Le terminal utilise un
 raster de 12×12 pixels, soit six lignes de demi-blocs ANSI en couleurs 24 bits,
@@ -45,8 +45,8 @@ vue principale. Consulter cette vue ne modifie aucun paramètre d'entraînement.
 
 Sous Linux, les fenêtres utilisent l'identité de bureau `mimir` et le SVG
 canonique pour être reconnues par le dock, y compris les hôtes Qt/GTK. Pour un
-lancement depuis un checkout, le [script d'installation](https://github.com/brit45/mimir-framework/blob/develop/scripts/tools/install_mimir_desktop.py),
-appelé avec `python3 scripts/tools/install_mimir_desktop.py`, enregistre l'entrée
+lancement depuis un checkout, le [script d'installation](https://github.com/brit45/mimir-framework/blob/develop/scripts/python/tools/install_mimir_desktop.py),
+appelé avec `python3 scripts/python/tools/install_mimir_desktop.py`, enregistre l'entrée
 `mimir.desktop` et son icône sous `~/.local/share`. L'option
 `--dry-run` affiche les fichiers prévus ; `--prefix` et `--executable` permettent
 un autre emplacement. Le script préserve les entrées personnalisées existantes.

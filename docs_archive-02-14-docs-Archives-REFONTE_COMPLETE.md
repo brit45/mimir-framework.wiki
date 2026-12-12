@@ -23,7 +23,7 @@ J'ai analysé et préparé une refonte complète du framework Mímir pour le ren
   - Plan d'action priorisé
 
 ### 2. **Infrastructure Mémoire Stricte** ✅
-- **[src/RuntimeAllocator.hpp](../../src/RuntimeAllocator.hpp)**: Gestionnaire mémoire
+- **[src/RuntimeAllocator.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/RuntimeAllocator.hpp)**: Gestionnaire mémoire
   - API `allocate_tensor()` / `allocate_buffer()`
   - RAII handles (auto-release)
   - Intégration MemoryGuard
@@ -31,7 +31,7 @@ J'ai analysé et préparé une refonte complète du framework Mímir pour le ren
   - Macros `RUNTIME_CHECK` / `RUNTIME_ERROR_STRICT`
 
 ### 3. **Implémentations Layers Manquants** ✅
-- **[src/LayerOpsExt.hpp](../../src/LayerOpsExt.hpp)**: 34 layers implémentés
+- **[src/LayerOpsExt.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LayerOpsExt.hpp)**: 34 layers implémentés
   - **Activations**: LeakyReLU, Mish, Softplus, HardSigmoid, HardSwish
   - **Element-wise**: Subtract, Divide
   - **Shape ops**: Squeeze, Unsqueeze, Chunk, Stack
@@ -43,7 +43,7 @@ J'ai analysé et préparé une refonte complète du framework Mímir pour le ren
   - Tous avec OpenMP, vérifications, documentation
 
 ### 4. **Switch-Case Refactorisé** ✅
-- **[docs/STRICT_MODE_SWITCH_PATCH.cpp](docs/STRICT_MODE_SWITCH_PATCH.cpp)**: 
+- **[docs/STRICT_MODE_SWITCH_PATCH.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/Archives/docs/STRICT_MODE_SWITCH_PATCH.cpp)**: 
   - 68 cases complets (100% coverage)
   - Zéro pass-through (remplacés par erreurs)
   - Allocations via RuntimeAllocator
@@ -60,7 +60,7 @@ J'ai analysé et préparé une refonte complète du framework Mímir pour le ren
   - Métriques de succès
 
 ### 6. **Automatisation** ✅
-- **[scripts/generate_op_coverage.sh](scripts/generate_op_coverage.sh)**:
+- **[scripts/bash/generate_op_coverage.sh](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/docs/Archives/scripts/bash/generate_op_coverage.sh)**:
   - Génère rapport de couverture automatiquement
   - Compte pass-through + allocations non gérées
   - Intégrable dans CI/CD
@@ -94,7 +94,7 @@ cd . # depuis la racine du depot
 # - docs/OP_COVERAGE.md ✅
 # - docs/MIGRATION_STRICT_MODE.md ✅
 # - docs/STRICT_MODE_SWITCH_PATCH.cpp ✅
-# - scripts/generate_op_coverage.sh ✅
+# - scripts/bash/generate_op_coverage.sh ✅
 ```
 
 #### Étape 2: Modifier Model.hpp

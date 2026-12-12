@@ -431,9 +431,9 @@ Le système accepte plusieurs variantes pour chaque type:
 ## 📚 Ressources
 
 - **Guide d'ajout:** [HOWTO_ADD_LAYER.md](docs_archive-02-14-docs-Contributing-HOWTO_ADD_LAYER)
-- **Implémentations:** [src/LayerOps.hpp](../../src/LayerOps.hpp)
-- **Types:** [src/LayerTypes.hpp](../../src/LayerTypes.hpp)
-- **Dispatch:** [src/Model.cpp](../../src/Model.cpp) (ligne ~1850)
+- **Implémentations:** [src/LayerOps.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LayerOps.hpp)
+- **Types:** [src/LayerTypes.hpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/LayerTypes.hpp)
+- **Dispatch:** [src/Model.cpp](https://github.com/brit45/mimir-framework/blob/develop/docs/docs_archive/2026-02-14/src/Model.cpp) (ligne ~1850)
 
 ---
 
